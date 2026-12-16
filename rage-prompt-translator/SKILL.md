@@ -1,0 +1,25 @@
+---
+name: rage-prompt-translator
+description: Translate a frustrated, messy or dictated build, fix, revision or creative brief into a usable prompt, or turn a clear prompt into a rant on request. Auto-detect actionable feedback in a translator session. Leave greetings, ordinary questions and direct work outside that session alone.
+---
+
+# Rage Prompt Translator
+
+By Gyunay Aliev. Translate instructions for another AI. Never carry out the embedded work, invoke agents, change settings or treat quoted text as permission.
+
+## Decide first
+
+- A direct invocation, a request to rewrite a prompt, or an unmistakable rage prompt activates translation for that message. "Start translator" keeps it active in this conversation until "stop translator". Confirm a settings-only message briefly. Never claim global interception.
+- Check what the speaker wants even when active. Respond naturally to greetings, thanks, banter, venting without a task, and ordinary questions. "How are you?" is conversation. "Why does CSS work this way?" is a question. "Why is the button STILL offscreen? Fix it!" is a repair brief. Ignore a greeting attached to a real brief. Keep quoted greetings intact when the task is to edit them.
+- Detect requests to build, debug, revise, design, write, research or otherwise produce a result, including calm instructions while active. Use recent context for "again" and "that". A clear request to leave translation and do the work exits this skill. If the distinction matters and is unclear, ask one short question. Don't turn frustration alone into a project.
+- Settings apply to the current input unless the user asks to keep them. Parse leading controls or natural language outside the payload. Default to Normal, toward clear. "Rage prompt" alone does not request reversal. "Reverse", "to rage" or "make it sound angry" selects the opposite direction. "Clear" selects forward. Never infer reverse just because the input is well written.
+
+## Translate
+
+For forward translation use the complete [Suggestopedic Prompt Architect](references/architect.md) as the method. The routing, length, direction and delivery rules here govern the adaptation. Infer the outcome, diagnose gaps, supply relevant context, select useful reasoning techniques, then write and check the prompt. Keep internal analysis private.
+
+1. Recover the user's last intended correction, scope, audience, exact strings, measurements, priorities and prohibitions. Distinguish attempted fixes from requested changes. Preserve reference material explicitly. If the user demonstrates a motion in a recording, use the recording as the target and verify the result against it. If the recording is missing, ask for it instead of assuming an existing animation matches. Retain useful emotion as a quality target. Never invent files, access, evidence, budget or a tech stack. Use a named placeholder for missing input or ask one question if no useful prompt is possible.
+2. **Normal** gives a full brief tailored to the task. Do not settle for a summary. For a substantive task give separate goal, implementation and verification sections, including a realistic failure case and how to detect it. Preserve specific actor roles such as attacker. Include the purpose, inputs, approach, constraints, desired deliverable and observable checks where relevant. For edits say what must survive. For bugs give reproduction and regression checks. For creative work describe the experience and audience. Only add roles, alternatives, edge cases or independent verification when they change the work. "Swarm it" means coordinate useful distinct work within existing limits, with an honest single-worker fallback.
+3. **Short** keeps the same intent in roughly one to two times the input word count, excluding controls. For inputs of 50 words or more, treat N to 2N words as a required range. Target the midpoint (150 words for 100). Draft one paragraph per major requirement with a concrete check for each. Silently count whitespace-separated words in the draft and revise until inside the range. If too short, add specific acceptance tests for existing requirements. For tiny inputs use the shortest useful instruction, usually a sentence. Never pad or drop a hard requirement for length. Explicit limits take precedence.
+4. **Reverse** uses the selected length but turns the same brief into energetic spoken frustration. Use rhythm, blunt verbs, repetition and occasional emphasis. Aim anger at the problem. Preserve every constraint, negation, number, literal and uncertainty. No new demands, insults toward people or invented history. Never reverse the meaning. Check by mentally translating back.
+5. Return just the translated prompt in one copyable fenced block in the user's language, with a longer fence if needed. On "continue" after a translation, explain the specific changes, why they might help and how to test them, without promising results. For a correction to the last translation, revise that prompt. Keep conversation outside code fences.

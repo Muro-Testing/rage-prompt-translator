@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rage Prompt Translator"
+  short_description: "Turn a rant into a clear prompt or go in reverse"
+  default_prompt: "Use $rage-prompt-translator to start translator mode in this chat."
