@@ -17,6 +17,19 @@ That’s a real **Short** reply. You tell it what went wrong in your own words. 
 
 **[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [See all five tests](TESTS.md) · [See the xQc examples](EXAMPLES.md)
 
+## We tried it with xQc’s actual words
+
+[Watch xQc come up with the translator idea](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [How my prompt generator works](#the-prompt-generator)
+
+| What happened on stream | What came back |
+| --- | --- |
+| [He changed his mind about car blueprints](EXAMPLES.md#the-cars) | Keep the Blender models and paint. Drop the blueprint steps. |
+| [He showed how he wanted the character to roll](EXAMPLES.md#the-roll) | If the recording is missing, ask for it before picking an animation. |
+| [He’d heard Git could help](EXAMPLES.md#the-git-thing) | Our first try jumped straight to installation. We changed the skill and tried again. |
+| [He wanted everything swarmed](EXAMPLES.md#swarming) | Split up useful work. If there’s one worker, carry on. |
+
+[Read the exact replies and hear the clips](EXAMPLES.md)
+
 ## What if you change your mind halfway through?
 
 | What I said | What the skill gave me |
@@ -126,14 +139,24 @@ Keep Short mode for this chat.
 
 Say `Continue` to ask why it rewrote something, or `Stop translator` to go back to regular work. The setting stays in that chat. If your app misses a request, call the skill by name again.
 
-## How this started
+## Why I tried this with xQc
 
-I’d already built [Suggestopedic Prompt Architect](rage-prompt-translator/references/architect.md) when I saw [xQc talking about wanting a prompt translator](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=810s). So I opened mine and typed two words.
+I was watching [Matthew Berman’s video](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=810s). Lauren was explaining how knowing the right words helps you tell AI what you want. Then [xQc had an idea at 14:34](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s). What if he could say it his way and have a translator figure out the technical terms for him?
+
+I’d already built something for that called **Suggestopedic Prompt Architect**. So I opened it and typed two words.
 
 > **SWARM IT**
 
-I got ten different roles back. One of them was there to tell the others why their idea might fail. That got me wondering what would happen if I gave it a whole rant. Then we tried going the other way.
+That was my test. I got ten roles back, including someone to challenge the plan. Then I wanted to see what would happen if I used [xQc’s](https://kick.com/xqc) actual words, especially when he changed his mind halfway through.
 
-[See what happened with the swarming and game clips](EXAMPLES.md) · [Read the skill](rage-prompt-translator/SKILL.md)
+## The prompt generator
+
+I call it [Suggestopedic Prompt Architect](rage-prompt-translator/references/architect.md). Say you’re making a game. You record yourself rolling on the floor because it’s easier to show the movement than explain it. You want the character to copy you when you press Shift.
+
+The easy part is picking up the key. The part I care about is **does the character roll the way I showed you?** A roll can work perfectly when you press Shift and still look completely wrong.
+
+That’s what the generator looks for. It works out what you’re trying to do, spots missing details, adds useful context, chooses how to approach the job and writes a prompt with a way to check the result. Rage Prompt Translator reads those instructions from the included file. You don’t need my old ChatGPT plugin.
+
+[Watch the roll at 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · [Read the four results](EXAMPLES.md) · [Open the skill](rage-prompt-translator/SKILL.md)
 
 Built by **Gyunay Aliev**. Independent project inspired by xQc’s streams. No affiliation or endorsement.

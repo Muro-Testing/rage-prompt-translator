@@ -1,6 +1,95 @@
-# From “SWARM IT” to a roll in a game
+# What happened when we tried xQc’s prompts?
 
-[Back to Rage Prompt Translator](README.md)
+[Back to the skill](README.md) · [Watch Matthew Berman’s breakdown](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [xQc on Kick](https://kick.com/xqc)
+
+We listened to the clips, checked the captions against the audio and ran xQc’s words through Rage Prompt Translator in Codex. The short quotes below are excerpts. We’ve described the rest of each input in our own words and kept the actual replies below. We added the mode names ourselves.
+
+## The cars
+
+**Normal mode**
+
+[2:53](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=173s) · [3:37](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s) · [3:58](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=238s)
+
+**“Forget all about that.”**
+
+He wants the AI team to build real cars in Blender. He starts describing how to find blueprints, turn them into parts and finish the cars with textures and paint. Then he takes back the blueprint idea. We joined his car instructions across the edits, leaving out the commentary and smoothing a few hesitations.
+
+> Coordinate the available AI team to create high-quality 3D models of real cars in Blender.
+>
+> Goal
+> Research real cars online and use reliable visual references to model them accurately. Produce finished models with textures, colors, and paint styles.
+>
+> Implementation
+> - Select real cars and collect suitable reference images and information. Record the sources used for each car.
+> - Create and assemble the cars in Blender, including their visible parts and distinguishing details.
+> - Apply textures, materials, colors, and paint styles appropriate to each car.
+> - Upload the finished assets to [destination], including the Blender files and any required texture files. If the destination or car selection is unclear, ask before uploading.
+> - Do not use the previously proposed blueprint workflow; that instruction was withdrawn.
+>
+> Verification
+> Compare each finished model with its references, checking proportions, recognizable details, materials, and paint. Open the delivered files to verify that geometry and textures are present and linked correctly. Flag missing references, textures, or unfinished details rather than presenting the model as complete.
+
+**What stood out** was that it kept the cars and dropped the blueprint workflow. It suggested reference images instead. That’s the skill’s interpretation of what he still wanted. It didn’t know where the files should go, so it left a placeholder.
+
+## The roll
+
+**Normal mode**
+
+[15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · **“I want him to roll.”**
+
+He’s recording a movement he wants the attacker to copy when he presses Shift. We supplied his spoken instructions through the start of the demonstration. The skill didn’t see the recording.
+
+> Goal:
+> Make the attacker character roll in the game when I press Shift. The roll should match the motion I demonstrate in my recording.
+>
+> Implementation:
+> - Use my recording as the reference for the attacker’s roll.
+> - Connect the Shift key to the roll action in the existing game.
+> - Preserve the character’s existing controls and behavior.
+> - If the recording is not available, ask me to provide it before choosing or creating the roll animation.
+>
+> Verification:
+> - In the game, press Shift and confirm the attacker rolls in a way that matches the recording.
+> - Check that normal movement and other existing controls still work.
+> - Check that pressing Shift does not leave the character stuck in the roll or prevent control from returning afterward.
+
+The useful bit here is the missing recording. Without it, an agent could make a working roll that looks nothing like the one he showed.
+
+## The Git thing
+
+**Short mode**
+
+[13:06](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=786s) · **“Do the Git thing.”**
+
+He’s heard Git could help with the load, but he isn’t sure what Git does. We left the muted words out.
+
+**First run**
+
+> Check whether Git is installed and install it if needed. Assess whether using Git would improve loading in this project, and configure or use it if appropriate.
+
+That got ahead of him. We still didn’t know what was slow. So we changed the skill to check a proposed fix first when the speaker doubts it and the problem is unclear. We ran the same words again.
+
+**After the change**
+
+> Clarify what “the load” refers to and check whether Git would help before making changes. If it is relevant, install or run Git as appropriate and explain what you did in simple terms.
+
+## Swarming
+
+**Short mode**
+
+[2:27](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=147s) · **“Keep swarming. I want everything swarmed.”**
+
+We included the next line about his willingness to spend tokens.
+
+> Keep using a swarm of agents throughout the work: delegate useful, distinct tasks in parallel whenever possible, within the available limits. I’m willing to spend the tokens needed; if agents aren’t available, continue the work yourself.
+
+It kept the request for parallel work. It didn’t specify how many agents or set a spending limit.
+
+## What we checked
+
+On 16 December 2026 we used fresh read-only Codex CLI sessions with `gpt-6.1-terra` and called `$rage-prompt-translator` by name. The logs show the bundled [Suggestopedic Prompt Architect](rage-prompt-translator/references/architect.md) was read in all five runs, including both Git attempts. We checked the translations, not the effect on a finished game. Different runs can give different answers.
+
+The examples below predate that check. We didn’t verify a separate reference read on those earlier runs.
 
 ## Earlier tests with the original plugin and the skill
 
