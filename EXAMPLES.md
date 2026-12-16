@@ -1,154 +1,306 @@
-# What happened when we tried xQc’s prompts?
+# What did we get from SWARM IT?
 
-[Back to the skill](README.md) · [Watch Matthew Berman’s breakdown](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [xQc on Kick](https://kick.com/xqc)
+[Back to the README](README.md) · [Watch xQc describe his idea](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [How we tested it](TESTS.md)
 
-We listened to the clips, checked the captions against the audio and ran xQc’s words through Rage Prompt Translator in Codex. The short quotes below are excerpts. We’ve described the rest of each input in our own words and kept the actual replies below. We added the mode names ourselves.
+I first typed `SWARM IT` into my Suggestopedic Prompt Architect in ChatGPT. It gave me a full protocol with ten roles, independent review and a way to decide between competing solutions. I wanted to see what the same two words would give me in Codex.
 
-## The cars
+We removed the 120-word cap from our old test. The skill contains the original plugin instructions and no sample answers. We didn’t tell it how many sections to write.
 
-**Normal mode**
+## SWARM IT
 
-[2:53](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=173s) · [3:37](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s) · [3:58](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=238s)
+**Normal in Codex**
 
-**“Forget all about that.”**
-
-He wants the AI team to build real cars in Blender. He starts describing how to find blueprints, turn them into parts and finish the cars with textures and paint. Then he takes back the blueprint idea. We joined his car instructions across the edits, leaving out the commentary and smoothing a few hesitations.
-
-> Coordinate the available AI team to create high-quality 3D models of real cars in Blender.
+> Use a coordinated team of agents to complete the task in the current conversation.
 >
-> Goal
-> Research real cars online and use reliable visual references to model them accurately. Produce finished models with textures, colors, and paint styles.
+> 1. Identify the desired outcome, constraints, and work already completed. If the task is unclear or missing, ask for it before assigning work.
+> 2. Divide the work into independent, well-defined subtasks. Assign each agent a clear objective, relevant context, and expected deliverable.
+> 3. Run independent work in parallel where the available tools and permissions allow. Keep dependent decisions sequential.
+> 4. Coordinate findings, resolve conflicts, and integrate the results into one coherent deliverable. Do not duplicate work unnecessarily.
+> 5. Verify the integrated result against the original task and report the outcome, supporting evidence, and any remaining limitations.
 >
-> Implementation
-> - Select real cars and collect suitable reference images and information. Record the sources used for each car.
-> - Create and assemble the cars in Blender, including their visible parts and distinguishing details.
-> - Apply textures, materials, colors, and paint styles appropriate to each car.
-> - Upload the finished assets to [destination], including the Blender files and any required texture files. If the destination or car selection is unclear, ask before uploading.
-> - Do not use the previously proposed blueprint workflow; that instruction was withdrawn.
+> If agent delegation is unavailable, say so and complete the work using the available capabilities. Do not claim agents performed work they did not perform.
+
+**Short in Codex**
+
+> Divide the task into independent parts, delegate them to agents working in parallel, and combine their results into one coherent, verified outcome.
+
+<details>
+<summary>Same two words with the downloaded plugin opened directly in Codex</summary>
+
+> Act as the lead coordinator for a focused team of specialist agents. Swarm the task or problem established in this conversation.
 >
-> Verification
-> Compare each finished model with its references, checking proportions, recognizable details, materials, and paint. Open the delivered files to verify that geometry and textures are present and linked correctly. Flag missing references, textures, or unfinished details rather than presenting the model as complete.
-
-**What stood out** was that it kept the cars and dropped the blueprint workflow. It suggested reference images instead. That’s the skill’s interpretation of what he still wanted. It didn’t know where the files should go, so it left a placeholder.
-
-## The roll
-
-**Normal mode**
-
-[15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · **“I want him to roll.”**
-
-He’s recording a movement he wants the attacker to copy when he presses Shift. We supplied his spoken instructions through the start of the demonstration. The skill didn’t see the recording.
-
-> Goal:
-> Make the attacker character roll in the game when I press Shift. The roll should match the motion I demonstrate in my recording.
+> First, identify the desired outcome, relevant context, constraints, and what a successful result would look like. If the task is unclear, make the most reasonable interpretation from the conversation and state your assumptions briefly. Ask a clarifying question only if the answer is essential to making progress.
 >
-> Implementation:
-> - Use my recording as the reference for the attacker’s roll.
-> - Connect the Shift key to the roll action in the existing game.
-> - Preserve the character’s existing controls and behavior.
-> - If the recording is not available, ask me to provide it before choosing or creating the roll animation.
+> Break the work into independent, meaningful subtasks. Assign each one to the specialist best suited to it, with a clear objective and expected deliverable. Run independent work in parallel when actual agent tools are available. Coordinate dependencies and avoid assigning duplicate work unless an independent review would materially improve the result.
 >
-> Verification:
-> - In the game, press Shift and confirm the attacker rolls in a way that matches the recording.
-> - Check that normal movement and other existing controls still work.
-> - Check that pressing Shift does not leave the character stuck in the roll or prevent control from returning afterward.
+> If agent tools are unavailable, carry out the specialist perspectives yourself and make clear that the work was performed sequentially rather than by separate agents.
+>
+> Bring the findings together into one coherent result. Resolve contradictions, check important claims against the available evidence, and identify any remaining uncertainty. Where execution is requested and tools permit it, complete the work and verify the outcome rather than stopping at a plan.
+>
+> Deliver:
+> 1. The completed result or recommended solution.
+> 2. The key findings and decisions that support it.
+> 3. Any material limitations, unresolved questions, or next actions.
 
-The useful bit here is the missing recording. Without it, an agent could make a working roll that looks nothing like the one he showed.
+</details>
 
-## The Git thing
+<details>
+<summary>Same two words with the original instructions supplied as text</summary>
 
-**Short mode**
+> Use a coordinated team of specialist agents to complete the task in the conversation. Identify the desired outcome and divide the work into independent, clearly scoped subtasks where parallel work will help.
+>
+> Assign each agent a specific responsibility and deliverable. Give each the relevant context and constraints, and avoid duplicating work unless independent verification is useful. Continue any work that does not depend on their results while they operate.
+>
+> Integrate their findings into one coherent result. Resolve contradictions, verify consequential claims and changes, and address any gaps before delivering. Follow all existing instructions and tool permissions; do not invent agent capabilities or claim delegation occurred if it is unavailable. If the task is unclear, use the available context and ask only for information essential to proceed.
 
-[13:06](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=786s) · **“Do the Git thing.”**
+</details>
 
-He’s heard Git could help with the load, but he isn’t sure what Git does. We left the muted words out.
+<details>
+<summary>Same skill with higher reasoning effort and verbosity requested</summary>
 
-**First run**
+> Use a coordinated team of agents to tackle the task in the surrounding conversation.
+>
+> First, identify the objective, constraints, available context, and what a successful result must deliver. Break the work into distinct, parallelizable subtasks. Assign each agent a clear scope, expected deliverable, and relevant context. Keep dependent work in sequence and avoid redundant investigation unless independent verification would be valuable.
+>
+> Act as the lead coordinator: continue useful work yourself, share material findings between agents, resolve conflicts using evidence, and integrate their results into one coherent outcome. If agents disagree, investigate the underlying issue rather than simply choosing a majority view.
+>
+> Use the available tools and permissions to complete the task, verify the result with checks appropriate to its nature, and address any failures. Do not invent findings or claim that an agent performed work it did not perform. If agent delegation is unavailable or restricted, carry out the work directly and state that limitation.
+>
+> Deliver the completed result, the key evidence or checks, and any material limitations. Ask for clarification only if missing information prevents meaningful progress; otherwise, make reasonable assumptions and proceed.
 
-> Check whether Git is installed and install it if needed. Assess whether using Git would improve loading in this project, and configure or use it if appropriate.
+</details>
 
-That got ahead of him. We still didn’t know what was slow. So we changed the skill to check a proposed fix first when the speaker doubts it and the problem is unclear. We ran the same words again.
+The Normal reply covered delegation and verification. It didn’t give me the original ten roles or a way to score competing solutions. Opening the downloaded plugin directly in Codex didn’t reproduce that first ChatGPT response either.
 
-**After the change**
+## Four clips from xQc
 
-> Clarify what “the load” refers to and check whether Git would help before making changes. If it is relevant, install or run Git as appropriate and explain what you did in simple terms.
+We checked the speech against the audio in [Matthew Berman’s breakdown](https://www.youtube.com/watch?v=I_DQY3v5Hfo). The links point to xQc speaking. We used the spoken requests in our tests and give short excerpts or summaries here. The first two words above were my own test.
 
 ## Swarming
 
-**Short mode**
-
 [2:27](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=147s) · **“Keep swarming. I want everything swarmed.”**
 
-We included the next line about his willingness to spend tokens.
+We included his comment about having the money for tokens. The reply added independent review. It didn’t set a spending limit.
 
-> Keep using a swarm of agents throughout the work: delegate useful, distinct tasks in parallel whenever possible, within the available limits. I’m willing to spend the tokens needed; if agents aren’t available, continue the work yourself.
+**Normal**
 
-It kept the request for parallel work. It didn’t specify how many agents or set a spending limit.
+> Use a multi-agent swarm throughout this task. I have the budget for the tokens, so favor thorough parallel work over minimizing token usage.
+>
+> Break the work into independent subtasks wherever possible and delegate them to agents with clear objectives, relevant context, and concrete deliverables. Use agents for research, implementation, independent review, testing, and verification as appropriate to the task. Continue looking for opportunities to delegate as new work or uncertainties emerge.
+>
+> Coordinate the agents actively: track their assignments, share relevant findings, resolve conflicting conclusions, and integrate their results into a coherent outcome. Have independent agents challenge important assumptions and review consequential work when useful. Keep dependent steps sequential, and avoid assigning multiple agents conflicting edits to the same files.
+>
+> Do not stop at a plan or partial result. Continue until the requested work is complete, the results have been checked, and any remaining limitations are clearly reported. If the environment limits the number of agents or prevents delegation, use all available capacity and explain the constraint briefly.
 
-## What we checked
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
 
-On 16 December 2026 we used fresh read-only Codex CLI sessions with `gpt-6.1-terra` and called `$rage-prompt-translator` by name. The logs show the bundled [Suggestopedic Prompt Architect](rage-prompt-translator/references/architect.md) was read in all five runs, including both Git attempts. We checked the translations, not the effect on a finished game. Different runs can give different answers.
-
-The examples below predate that check. We didn’t verify a separate reference read on those earlier runs.
-
-## Earlier tests with the original plugin and the skill
-
-I ran the original plugin instructions locally through Codex, then tried the new skill on the same inputs. The original test requested up to 120 words per rewrite. Below are the prompt bodies, without the plugin's follow-up invitation. These examples test the translation. We didn't run a swarm or build the game.
-
-### Two words
-
-My input was `SWARM IT`. Here’s what the original plugin returned on this run.
-
-> Use parallel agents to tackle the task wherever work can be divided into independent, useful subtasks. First identify the objective, available context, and dependencies. Delegate distinct responsibilities with clear deliverables, then integrate the results into one coherent outcome. Resolve conflicts, check for gaps, and verify the final work against the original objective. Keep dependent steps sequential and avoid duplicate effort. If parallel agents are unavailable, proceed efficiently with the same division of work and state that limitation.
-
-With the new skill in Short mode, I got this.
-
-> Coordinate distinct useful tasks in parallel within the available limits; if only one worker is available, complete them sequentially.
-
-### Keep swarming
-
-[xQc at 2:23](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=143s) in Matthew Berman’s breakdown.
-
-> Keep swarming. I WANT EVERYTHING SWARMED.
-
-<details><summary>Original plugin output</summary>
-
-> Continue using parallel agents throughout the task. Actively look for every meaningful opportunity to divide research, implementation, review, and verification into independent workstreams. Give each agent a specific scope and deliverable; coordinate dependencies and prevent unnecessary overlap. Integrate their findings as they arrive, resolve disagreements using evidence, and continue delegating until the objective is complete. Keep inherently dependent steps sequential. If agent capacity is limited, prioritize the highest-impact parallel work and use available capacity continuously.
+> Use parallel sub-agents throughout this task wherever they can make meaningful independent progress. I’m willing to spend the tokens needed for thorough work.
+>
+> First, identify the workstreams that can run concurrently, then delegate them with clear objectives, relevant context, and expected deliverables. Use additional rounds of delegation as new independent questions, implementation tasks, or review needs emerge. Assign independent verification or critique where it will improve confidence.
+>
+> Coordinate the agents’ work, reconcile conflicting findings, and integrate their results into a coherent final outcome. Avoid duplicating work unless independent checking is useful. Handle dependencies in the necessary order, and continue until the task is complete.
 
 </details>
 
-**Normal mode**
+## The cars
 
-> Continue the existing work and coordinate distinct, useful parts of the remaining task across available workers within the current limits. Give each worker a clear scope, reconcile their results, and integrate and verify the outcome. If additional workers are unavailable, continue with a single worker and report that limitation honestly rather than claiming the work was swarmed.
+[2:53](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=173s) · [3:37](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=217s) · [3:58](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=238s)
 
-### The roll
+We joined his car instructions across the cuts, leaving out the commentary and smoothing some hesitations. He asks for Blender models with different paint finishes, then takes back the idea of using blueprints. The prompt kept the paint and dropped the blueprint steps. It still assumes there’s somewhere to upload the files.
 
-[At 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s), xQc starts recording himself to show how his attacker should roll when he presses Shift. I used the longer spoken passage through 15:59, including the repeated words, as transcribed in the automatic captions. This is a summary of that input. The test used text alone.
+**Normal**
 
-<details><summary>Original plugin output</summary>
-
-> Help me implement a player-controlled attacker character. I have a recorded roll motion that I want the character to perform when I press Shift during gameplay.
+> Act as a team of automotive researchers, 3D artists, and Blender specialists. Create textured, colored 3D models of real cars.
 >
-> First, explain how to capture or import the motion as an animation, attach it to the attacker character, and set it up in the game’s animation system. Then show how to bind Shift to play the roll animation, including any necessary movement or collision handling. Provide practical, step-by-step instructions and working code appropriate to my game engine.
+> 1. Research real cars online and select suitable reference vehicles. Record each car’s make, model, year, and links to the references used.
+> 2. Use the references to model each car in Blender, paying attention to its recognizable proportions, body shape, and distinguishing details. Build the models from separate parts where practical.
+> 3. Create and apply materials and textures, including paint, glass, lights, tires, wheels, and interior details where visible. Develop paint and color variants that suit each vehicle.
+> 4. Render clear views that show the finished models and their materials. Review the renders for proportion, surface quality, and visual consistency, then refine any obvious issues.
+> 5. Organize the Blender files, textures, and renders so each car and its variants are easy to identify. Upload the finished assets to the available destination.
 >
-> Ask which engine and motion-capture method I’m using if those details are needed before giving engine-specific steps. State any assumptions clearly.
+> Work with the tools and access available. Report which vehicles and assets were completed, link to the outputs, and identify any limitations or steps that could not be completed.
+
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
+
+> Assemble and coordinate a team of AI specialists to create detailed 3D car models in Blender, using real cars as references.
+>
+> Research real cars online and select suitable examples. For each car, gather and catalog reliable visual references, noting the make, model, year, variant, source, and any uncertainties. Use those references to model the car’s body and recognizable parts in 3D, then apply materials, textures, colors, and paint finishes that suit the chosen vehicle.
+>
+> Organize the work as a practical production pipeline:
+>
+> 1. Assign clear responsibilities for research, reference cataloging, 3D modeling, materials, rendering, and quality review.
+> 2. Choose an initial car and explain why it is a good starting point. If I have already provided car choices, use those instead.
+> 3. Build and organize the Blender project, keeping major parts and materials editable.
+> 4. Create polished renders that show the finished model from useful angles.
+> 5. Review the model against the references, correct visible inaccuracies, and document any limitations.
+> 6. Provide the Blender project, renders, reference catalog, and any texture assets needed to open the project correctly. Upload the deliverables if an upload destination is available; otherwise, provide their file locations and ask where they should be uploaded.
+>
+> Use available tools to carry out the work, and report progress and completed deliverables accurately. Do not use or research blueprints; I withdrew that part of the request.
 
 </details>
 
-**Normal mode**
+## The Git thing
 
-> Goal: In the game, make my character roll when I press Shift, matching the motion I demonstrate in my recording. I am the attacker in the game.
+[13:06](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=786s) · **“Do the Git thing.”**
+
+He’s heard Git could help with the load. We left the muted words out. The reply asks the agent to check whether Git would help and keeps uploads and commits behind approval.
+
+**Normal**
+
+> Help me determine whether Git is useful for this project and set it up if appropriate. I’m unfamiliar with Git, and I’ve heard it might help with “the load,” but I don’t know what that means.
 >
-> Implementation: Use the recording as the target for the roll's movement and timing. If the recording is not available, ask me to provide it before choosing or changing the animation. Connect the demonstrated roll to the Shift key while preserving existing game controls and behavior outside this change.
+> First, inspect the project and check whether Git is installed and whether the project already uses it. Explain briefly what Git does and whether it would help with the kind of load you find here; don’t assume it improves performance.
 >
-> Verification: Test in the game as the attacker: press Shift and confirm the character rolls. Compare the resulting motion and timing against the recording. A roll that triggers successfully but looks different from the demonstration does not meet the goal; adjust it and check again.
+> If Git is suitable, install it only if needed, then set up or use a local repository while preserving existing files and any existing Git history. Review files that should be excluded before creating a commit. Don’t connect to a remote service, upload files, or create a commit without explaining those steps and getting my approval.
+>
+> Tell me what you found, what you did, and any practical next step in plain language.
 
-### Does Short work on a longer rant?
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
 
-Here’s a 100-word checkout example from our own test.
+> You are a software engineer helping a nontechnical user who has been told that Git might improve “the load.” Investigate what they mean in the context of the current project, then take the appropriate action.
+>
+> 1. Inspect the project and its existing setup. Check whether Git is installed and whether the project is already a Git repository.
+> 2. Determine whether Git is relevant to the loading problem or whether the advice may refer to something else, such as Git LFS, deployment, or retrieving project files. Do not assume Git itself will make the application load faster.
+> 3. If Git is needed and available, use it for the specific task that benefits the project. If it is missing, install it only if installation is supported and authorized in the current environment; otherwise, provide the exact next step needed.
+> 4. Preserve existing work. Do not overwrite files, discard changes, commit, push, or modify a remote repository without clear authorization.
+> 5. Verify the result and explain in plain language what you did, what Git is, and whether it addresses the loading issue. If the intended task remains unclear after inspecting the project, ask one concise question that identifies the available options.
+
+</details>
+
+## The roll
+
+[15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · **“I want him to roll.”**
+
+He’s recording the movement he wants the attacker to copy. We used his words through the start of the demonstration. We didn’t give the model a video. The reply kept the recording as the target and included the return to normal control.
+
+**Normal**
+
+> Help me add a roll action to my game’s attacker character.
+>
+> I’ll record myself performing the motion and provide the recording as the reference. When I press Shift during gameplay, I want the attacker to roll in the same way.
+>
+> Inspect the existing game project and the recording first. Then implement the action using the project’s current engine, input system, character controller, and animation workflow. Match the recorded motion as closely as the available tools and footage allow.
+>
+> Make sure pressing Shift triggers one complete roll, the character returns smoothly to normal control afterward, and the action works with the existing movement and animations. Test it in the game and explain any limitations or missing assets that prevent a faithful match.
+
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
+
+> Act as a game development assistant. Help me make my player character perform a roll when I press the Shift key during gameplay.
+>
+> The motion I demonstrate in my recording is the reference for how the roll should look. Use the recording to identify the intended movement if it is available; otherwise, ask me to provide it or describe the movement.
+>
+> First, identify the game engine, the player character setup, and whether a roll animation already exists. If that information is unavailable, ask the fewest questions needed or clearly state your assumptions.
+>
+> Then give me practical, step-by-step instructions and any required code to:
+>
+> 1. Detect a Shift key press.
+> 2. Trigger the character’s roll animation and movement.
+> 3. Prevent the roll from repeatedly triggering while the key is held or another roll is already in progress.
+> 4. Return the character to normal control when the roll finishes.
+> 5. Test the result in the game and adjust its speed, distance, and timing to match the demonstrated motion.
+>
+> Explain where to put each script or setting, and keep the instructions suitable for someone who may be new to game development.
+
+</details>
+
+## Two everyday tests
+
+These last two are our own examples.
+
+## Undo
+
+> I hit undo ONCE and the entire drawing disappears. Undo just the last stroke. Keep the rest.
+
+**Normal**
+
+> Fix the drawing app’s undo behavior. Currently, pressing Undo once makes the entire drawing disappear. Each completed stroke should be one undoable action: pressing Undo once must remove only the most recently completed stroke and leave all earlier strokes exactly as they were.
+>
+> Inspect the existing drawing and history implementation, identify the cause, and fix it within the current architecture. Preserve the existing drawing behavior and any supported redo functionality.
+>
+> Verify that:
+> - Drawing several strokes and pressing Undo once removes only the last stroke.
+> - Repeated Undo removes strokes one at a time in reverse order.
+> - Undo on an empty history leaves the canvas unchanged.
+> - If redo is supported, it restores strokes one at a time, and drawing a new stroke after undo updates the redo history appropriately.
+>
+> Run relevant tests or add focused coverage for the history behavior, then report the cause, the fix, and how you verified it.
+
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
+
+> Fix the drawing editor’s undo behavior.
+>
+> When I press Undo once, remove only the most recent completed stroke. Every earlier stroke must remain visible and unchanged. Repeated Undo actions should remove strokes one at a time, in reverse order.
+>
+> Inspect how strokes are stored and how undo history is recorded. Fix the underlying history or state update so a single stroke is one undoable action, rather than clearing or replacing the entire drawing. Preserve the existing drawing behavior and avoid unrelated changes.
+>
+> Verify the fix by drawing several strokes, pressing Undo once, and confirming that only the last stroke disappears. Also check that repeated Undo actions work correctly and that Undo on an empty drawing does not cause an error.
+
+</details>
+
+## Checkout
 
 > Bro the checkout is driving me insane. Every time I hit pay twice it sends the order twice and now people get two receipts. Fix the problem, please. Do not just hide the button. Keep the design exactly as it is, keep keyboard checkout working, and please don't change the payment provider. I need you to test slow connections, double clicks and retries after a timeout. Show me what was happening, which files you touched and how I can reproduce it locally. Use fake payments only. Don't deploy anything. I want to see the tests pass before we go live.
 
-**Short mode · five sentences**
+**Normal**
 
-> Fix checkout so repeated payment attempts create only one order and one receipt; do not merely hide the button. Keep the design exactly as it is, preserve keyboard checkout, and do not change the payment provider. Test slow connections, double clicks, and retries after a timeout using fake payments only. Explain what was happening, list the files changed, and provide local reproduction steps. Do not deploy; show that the tests pass before going live.
+> Act as a senior software engineer fixing a duplicate-order defect in an existing checkout.
+>
+> Customers can submit payment twice, resulting in duplicate orders and receipts. Investigate the checkout and payment flow, reproduce the cause, and implement a fix that prevents duplicate processing. Do not assume the duplicate submissions originate only from mouse clicks; consider keyboard submission, concurrent requests, retries, and uncertain outcomes after a timeout.
+>
+> Requirements:
+> - Preserve the existing design and keyboard checkout behavior.
+> - Keep the current payment provider.
+> - Do not rely solely on hiding or disabling the pay button. Ensure duplicate requests are handled safely in the server and payment flow, using the existing provider’s capabilities where appropriate.
+> - Handle retries after a timeout without creating a second order, payment, or receipt when the original attempt succeeded.
+> - Use fake payments only. Do not deploy or make live payment requests.
+>
+> Add and run meaningful tests covering slow connections, rapid double clicks or submissions, and retries after a timeout. Include concurrent requests and verify the resulting order, payment, and receipt behavior where the application supports them. Report any scenarios you cannot verify and why.
+>
+> When finished, explain:
+> 1. What caused the duplicate orders and receipts.
+> 2. What you changed and which files you touched.
+> 3. The tests you ran and their results.
+> 4. How to reproduce the original issue and verify the fix locally using fake payments.
+>
+> Show the test results before any go-live decision. Do not deploy.
+
+<details>
+<summary>Compare with the original instructions supplied as text</summary>
+
+> You are a senior engineer debugging a production checkout. Investigate and fix the issue in the existing codebase: when a customer activates Pay twice, the checkout can create two orders and send two receipts.
+>
+> First trace the checkout flow from payment submission through order creation and receipt delivery. Identify where duplicate requests can produce duplicate effects. Then implement a durable fix that prevents duplicate charges, orders, and receipts for the same checkout attempt, including when requests overlap or a response times out and the customer retries. Use the existing payment provider and its supported idempotency mechanisms where applicable. Preserve legitimate subsequent purchase attempts; do not assume every repeat request represents a duplicate.
+>
+> Constraints:
+> - Keep the checkout design exactly as it is. Do not treat hiding or disabling the Pay button as the fix.
+> - Preserve keyboard checkout and existing accessibility behavior.
+> - Use fake payments only for investigation and testing. Do not create real charges.
+> - Do not deploy or make production changes.
+> - Follow existing project conventions and keep changes focused.
+>
+> Verify the fix with meaningful automated tests covering:
+> 1. Rapid double clicks or two overlapping payment submissions.
+> 2. Slow connections and delayed responses.
+> 3. A timeout followed by a retry, including the case where the first request completed despite the timeout.
+> 4. Keyboard submission.
+> 5. A normal successful checkout and a legitimate new purchase attempt.
+>
+> Run the relevant tests and show their actual results. If any required test cannot run, state why and distinguish unverified behavior from passing results.
+>
+> Report:
+> - What caused the duplicate orders and receipts, supported by the relevant code.
+> - What changed and how the fix prevents duplicates.
+> - Every file touched, with its purpose.
+> - Clear steps to reproduce the original issue locally using fake payments, and to run the verification tests.
+> - Test results and any remaining limitations.
+>
+> Inspect the repository before making assumptions. If essential details are missing, make the safest reasonable choice supported by the code and state it in your report.
+
+</details>
+
+The examples show the prompt bodies. [See the follow-up invitation and test details](TESTS.md).

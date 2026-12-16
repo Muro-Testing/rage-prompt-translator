@@ -15,7 +15,17 @@ Ever asked AI to move the subtitles and somehow the whole video moved? 😂
 
 That’s a real **Short** reply. You tell it what went wrong in your own words. It gives you a prompt you can check and paste into the AI doing the work.
 
-**[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [See all five tests](TESTS.md) · [See the xQc examples](EXAMPLES.md)
+**[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
+
+## Try the two words that started this
+
+```text
+$rage-prompt-translator SWARM IT
+```
+
+**Normal** uses my original Suggestopedic Prompt Architect instructions. There’s no word cap or fixed outline. **Short** is for when you want the same idea in a sentence or two.
+
+In my first ChatGPT test I got ten specialist roles. In Codex I got a shorter plan for dividing the work and checking it. [Read the actual replies side by side](EXAMPLES.md#swarm-it).
 
 ## We tried it with xQc’s actual words
 
@@ -24,9 +34,9 @@ That’s a real **Short** reply. You tell it what went wrong in your own words. 
 | What happened on stream | What came back |
 | --- | --- |
 | [He changed his mind about car blueprints](EXAMPLES.md#the-cars) | Keep the Blender models and paint. Drop the blueprint steps. |
-| [He showed how he wanted the character to roll](EXAMPLES.md#the-roll) | If the recording is missing, ask for it before picking an animation. |
-| [He’d heard Git could help](EXAMPLES.md#the-git-thing) | Our first try jumped straight to installation. We changed the skill and tried again. |
-| [He wanted everything swarmed](EXAMPLES.md#swarming) | Split up useful work. If there’s one worker, carry on. |
+| [He showed how he wanted the character to roll](EXAMPLES.md#the-roll) | Use his recording as the reference and return control after the roll. |
+| [He’d heard Git could help](EXAMPLES.md#the-git-thing) | Check whether Git would help before setting it up. |
+| [He wanted everything swarmed](EXAMPLES.md#swarming) | Split the work and have agents challenge important assumptions. |
 
 [Read the exact replies and hear the clips](EXAMPLES.md)
 
@@ -42,14 +52,14 @@ It caught the **3 seconds**. It also understood that “How are you?” was the 
 
 | A perfectly reasonable request | Reverse + Short |
 | --- | --- |
-| Save my draft every 30 seconds. Never publish it automatically. | Just save my draft every 30 seconds! And never publish it automatically! |
+| Save my draft every 30 seconds. Never publish it automatically. | Save my draft every 30 seconds, for crying out loud. And NEVER publish it automatically. |
 
 ## Which one should I use?
 
 | You want | Start with | What you get |
 | --- | --- | --- |
 | Something quick to paste | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
-| Help explaining a bigger job | `Normal:` | The goal, what to change and how to check it worked. This is the default. |
+| Help explaining a bigger job | `Normal:` | My original Suggestopedic Prompt Architect instructions. The task determines the structure. This is the default. |
 | A rant with the same instructions | `Reverse short:` or `Reverse normal:` | The tone changes. Your numbers and limits should stay put. |
 
 <details>
@@ -61,20 +71,17 @@ It caught the **3 seconds**. It also understood that “How are you?” was the 
 
 **What came back**
 
-> Fix undo in the drawing tool.
+> Fix the drawing app’s undo behavior. Currently, pressing Undo once makes the entire drawing disappear. Each completed stroke should be one undoable action: pressing Undo once must remove only the most recently completed stroke and leave all earlier strokes exactly as they were.
 >
-> Goal:
-> Pressing Undo once should remove only the most recent stroke and leave all earlier strokes intact.
+> Inspect the existing drawing and history implementation, identify the cause, and fix it within the current architecture. Preserve the existing drawing behavior and any supported redo functionality.
 >
-> Implementation:
-> Investigate how strokes are recorded and how the undo history restores the drawing. Correct the history behavior so each completed stroke can be undone individually. Preserve the rest of the drawing.
+> Verify that:
+> - Drawing several strokes and pressing Undo once removes only the last stroke.
+> - Repeated Undo removes strokes one at a time in reverse order.
+> - Undo on an empty history leaves the canvas unchanged.
+> - If redo is supported, it restores strokes one at a time, and drawing a new stroke after undo updates the redo history appropriately.
 >
-> Verification:
-> 1. Draw several distinct strokes, then press Undo once. Confirm that only the last stroke disappears.
-> 2. Press Undo again and confirm that only the next most recent stroke disappears.
-> 3. Draw a new stroke after undoing, then undo it. Confirm that the remaining earlier strokes stay visible.
->
-> The failure to prevent is a single Undo clearing the entire drawing.
+> Run relevant tests or add focused coverage for the history behavior, then report the cause, the fix, and how you verified it.
 
 </details>
 
@@ -134,7 +141,7 @@ Want to keep talking without typing the skill name every time? Send this once.
 ```text
 $rage-prompt-translator
 Start translator.
-Keep Short mode for this chat.
+Keep Normal mode for this chat.
 ```
 
 Say `Continue` to ask why it rewrote something, or `Stop translator` to go back to regular work. The setting stays in that chat. If your app misses a request, call the skill by name again.
@@ -155,8 +162,8 @@ I call it [Suggestopedic Prompt Architect](rage-prompt-translator/references/arc
 
 The easy part is picking up the key. The part I care about is **does the character roll the way I showed you?** A roll can work perfectly when you press Shift and still look completely wrong.
 
-That’s what the generator looks for. It works out what you’re trying to do, spots missing details, adds useful context, chooses how to approach the job and writes a prompt with a way to check the result. Rage Prompt Translator reads those instructions from the included file. You don’t need my old ChatGPT plugin.
+That’s what the generator looks for. It works out what you’re trying to do, spots missing details, adds useful context, chooses how to approach the job and writes a prompt with a way to check the result. The full instructions are inside [the skill](rage-prompt-translator/SKILL.md). You don’t need my old ChatGPT plugin.
 
-[Watch the roll at 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · [Read the four results](EXAMPLES.md) · [Open the skill](rage-prompt-translator/SKILL.md)
+[Watch the roll at 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · [Compare the replies](EXAMPLES.md) · [Open the skill](rage-prompt-translator/SKILL.md)
 
 Built by **Gyunay Aliev**. Independent project inspired by xQc’s streams. No affiliation or endorsement.

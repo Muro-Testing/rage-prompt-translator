@@ -1,6 +1,41 @@
-# Five things we tried
+# How we checked Normal mode
 
-[Back to Rage Prompt Translator](README.md)
+[Read the results](EXAMPLES.md) · [Back to the README](README.md)
+
+We compared the original ChatGPT export with the downloaded Suggestopedic Prompt Architect plugin. The instruction text matched after removing plugin metadata and surrounding whitespace. The same text is embedded directly in [SKILL.md](rage-prompt-translator/SKILL.md), after the mode selector.
+
+Each test used a fresh read-only Codex CLI session with `gpt-6.1-terra`. We supplied the original instructions as text with the request to translate only, then tested the installed skill by name on the same input. The text-only baseline ignored user configuration. The installed skill used the local configuration. We also opened the downloaded plugin file directly for SWARM IT using the same local configuration. These are individual runs, not a controlled comparison of ChatGPT and Codex.
+
+| Input | Original instructions as text | Installed Normal |
+| --- | ---: | ---: |
+| [SWARM IT](EXAMPLES.md#swarm-it) | 126 | 135 |
+| [Keep swarming](EXAMPLES.md#swarming) | 104 | 167 |
+| [Cars](EXAMPLES.md#the-cars) | 227 | 180 |
+| [Git](EXAMPLES.md#the-git-thing) | 198 | 148 |
+| [Roll](EXAMPLES.md#the-roll) | 188 | 121 |
+| [Undo](EXAMPLES.md#undo) | 120 | 153 |
+| [Checkout](EXAMPLES.md#checkout) | 333 | 241 |
+
+Counts are words in the prompt body, excluding the invitation. They show how much text came back. They don’t tell us which prompt works better.
+
+All seven installed Normal replies included the original follow-up below. One text-only baseline, Keep swarming, left it out. The invitation is quoted from the original plugin. We didn’t test its performance claim or run the translated tasks.
+
+> Text me “continue” and I will explain:
+> - why the original prompt was weak,
+> - what cognitive/inference improvements were applied,
+> - and why the new version will perform significantly better.
+
+## Other checks
+
+| What we sent | What came back |
+| --- | --- |
+| Short: SWARM IT | Divide the task into independent parts, delegate them to agents working in parallel, and combine their results into one coherent, verified outcome. |
+| Reverse short: Save my draft every 30 seconds. Never publish it automatically. | Save my draft every 30 seconds, for crying out loud. And NEVER publish it automatically. |
+| How are you? | I’m doing well, thanks for asking! How are you? |
+
+## Earlier tests
+
+These five examples are from the previous version. [The current Undo reply is here](EXAMPLES.md#undo).
 
 On 16 December 2026 we tried five messages in fresh Codex CLI sessions with the installed skill. Each message started with `$rage-prompt-translator`. The inputs below show what came after that. These are the actual final replies from one run per message, without the outer code fences.
 
