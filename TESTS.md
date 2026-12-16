@@ -1,4 +1,22 @@
-# How we checked Normal mode
+# Does it keep the point when the tone changes?
+
+[See every current reply](EXAMPLES.md#swarm-it) · [Back to the README](README.md)
+
+We called the installed skill by name in separate read-only Codex sessions with `gpt-6.1-terra`. No example replies were provided. We kept the original Architect text and added guidance about how much detail the job needs. We checked the prompt bodies below. We didn’t execute the tasks or measure whether the translated prompts improve a finished product.
+
+| Check | What happened |
+| --- | --- |
+| SWARM IT twice | Both replies defined the objective, delegated work, handled disagreement and covered the case where agents are unavailable. The first had 499 words and the second had 557. The previous run had 135. |
+| A ten-minute lesson | It asked for practical graph examples, a way to check your answers and a checklist for next time. |
+| One button label | The new text survived unchanged. No other edits were requested. |
+| Short | The same two-word input fit in one compact reply. |
+| Reverse | The first attempt swore but rarely used the requested rallying cry. We tightened the voice instructions and ran the five Reverse cases again. The published examples show those reruns. |
+| Stop rules | Rendering stops on the first failed clip. Test retries end on success or after three attempts. |
+| Clean language | The loop request stayed clean. |
+
+The goal was to recover the useful decisions in the original ChatGPT answer. The fresh responses choose specialists around the task. They don’t prescribe the original ten roles. The sample is small and different models may answer differently.
+
+## Previous comparison
 
 [Read the results](EXAMPLES.md) · [Back to the README](README.md)
 
@@ -8,7 +26,7 @@ Each test used a fresh read-only Codex CLI session with `gpt-6.1-terra`. We supp
 
 | Input | Original instructions as text | Installed Normal |
 | --- | ---: | ---: |
-| [SWARM IT](EXAMPLES.md#swarm-it) | 126 | 135 |
+| [SWARM IT](EXAMPLES.md#previous-version) | 126 | 135 |
 | [Keep swarming](EXAMPLES.md#swarming) | 104 | 167 |
 | [Cars](EXAMPLES.md#the-cars) | 227 | 180 |
 | [Git](EXAMPLES.md#the-git-thing) | 198 | 148 |

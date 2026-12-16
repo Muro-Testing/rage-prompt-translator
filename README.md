@@ -25,9 +25,9 @@ $rage-prompt-translator SWARM IT
 
 **Normal** uses my original Suggestopedic Prompt Architect instructions. There’s no word cap or fixed outline. **Short** is for when you want the same idea in a sentence or two.
 
-In my first ChatGPT test I got ten specialist roles. In Codex I got a shorter plan for dividing the work and checking it. [Read the actual replies side by side](EXAMPLES.md#swarm-it).
+In my first ChatGPT test I got ten specialist roles. Early on, the Codex version gave me a paragraph about dividing up the work. Now it asks who owns each part, what happens when two agents disagree and how to check the final result. [Compare two fresh runs](EXAMPLES.md#swarm-it).
 
-## We tried it with xQc’s actual words
+## Earlier tests with xQc’s actual words
 
 [Watch xQc come up with the translator idea](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [How my prompt generator works](#the-prompt-generator)
 
@@ -48,11 +48,23 @@ In my first ChatGPT test I got ten specialist roles. In Codex I got a shorter pl
 
 It caught the **3 seconds**. It also understood that “How are you?” was the bit I wanted to keep in the video.
 
-## And yes, you can go backwards 😂
+## Want to go the other way? 😂
 
-| A perfectly reasonable request | Reverse + Short |
-| --- | --- |
-| Save my draft every 30 seconds. Never publish it automatically. | Save my draft every 30 seconds, for crying out loud. And NEVER publish it automatically. |
+Tell it what you want in the calmest way possible. Add `Reverse:` and see what comes back. **Reverse swears by default.** Add `clean language` if you’re showing it at work.
+
+**What I typed**
+
+> Reverse: Keep rendering until all 12 clips are done. If one fails, stop immediately and show me its filename. Leave the originals alone.
+
+**What came back**
+
+> Keep going, you bastard! Render all 12 clips unless one fails. If a single fucking clip fails, stop immediately and show me its filename.
+>
+> And leave the originals alone. I want the giga render marathon, not a blender full of source files.
+
+The bit I checked first was the stop rule. If clip three fails, I still want to hear about clip three.
+
+[See the other rants and the clean version](EXAMPLES.md#reverse)
 
 ## Which one should I use?
 
@@ -60,10 +72,10 @@ It caught the **3 seconds**. It also understood that “How are you?” was the 
 | --- | --- | --- |
 | A quick reply | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
 | Help explaining a bigger job | `Normal:` | The full original method. The task determines the structure. This is the default. |
-| A rant | `Reverse short:` or `Reverse normal:` | The tone changes. Your numbers and limits should stay put. |
+| A rant | `Reverse short:` or `Reverse normal:` | Swearing and exaggeration. Check that your limits survived. |
 
 <details>
-<summary><strong>See Normal in action</strong> · I hit undo ONCE and the entire drawing disappears.</summary>
+<summary><strong>Earlier Normal test</strong> · I hit undo ONCE and the entire drawing disappears.</summary>
 
 **What I typed**
 

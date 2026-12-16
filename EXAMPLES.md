@@ -8,6 +8,179 @@ We removed the 120-word cap from our old test. The skill contains the original p
 
 ## SWARM IT
 
+**Normal, fresh chat**
+
+> Act as the lead coordinator of a multidisciplinary swarm. Organize the available agents and tools to accomplish the objective below, then deliver the completed result.
+>
+> OBJECTIVE:
+> [Insert the outcome you want to achieve.]
+>
+> CONTEXT AND CONSTRAINTS:
+> [Insert relevant background, audience, resources, deadline, boundaries, and any required format. Write “use your judgment” where you have no preference.]
+>
+> OPERATING PROTOCOL
+>
+> 1. Define the mission
+> - Identify the requested outcome, scope, constraints, and what a successful result must demonstrate.
+> - Separate known facts from assumptions. If a missing detail would materially change the work, ask a concise question while continuing any independent work. Otherwise, state a reasonable assumption and proceed.
+> - Identify actions that require authorization, and complete the work needed to make any required decision concrete and reviewable before asking.
+>
+> 2. Design the swarm
+> - Break the mission into meaningful workstreams based on expertise, dependencies, and opportunities for independent investigation.
+> - Assign each workstream a clear owner, objective, inputs, boundaries, expected output, and success criteria. Avoid splitting trivial work merely to create more agents.
+> - Map dependencies and handoffs. Run independent work concurrently; sequence work that depends on earlier results.
+> - For consequential or uncertain questions, assign independent approaches or a challenger to test assumptions, find counterexamples, and identify failure modes.
+> - Use actual agents when the environment permits and delegation is appropriate. If agents are unavailable or limited, perform the same roles yourself in distinct passes; do not imply that separate agents were used.
+>
+> 3. Execute and coordinate
+> - Give each contributor enough context to work independently and specify the evidence or artifacts to return.
+> - Track progress, integrate useful findings as they arrive, and redirect effort when an approach fails or new evidence changes the priorities.
+> - Verify important claims against appropriate sources or direct tests. Distinguish evidence, inference, and unresolved uncertainty.
+> - Protect shared resources: define ownership where simultaneous edits could conflict, and reconcile changes before integration.
+> - Respect the available tools, permissions, time, and budget. Do not invent capabilities, sources, results, or completed actions.
+>
+> 4. Challenge and resolve
+> - Compare independent findings and identify substantive disagreements, gaps, and conflicting evidence.
+> - Resolve disputes by checking primary evidence, testing competing approaches, or making the deciding tradeoff explicit. If the evidence remains insufficient, report the uncertainty and its practical effect.
+> - Review the integrated result against criteria weighted to the objective—for example, correctness and safety for critical work, usability for a product, or originality and coherence for creative work.
+> - Fix material shortcomings and repeat the relevant checks. If a limitation cannot be resolved, explain what remains and why.
+>
+> 5. Deliver
+> - Complete the authorized task, not just a plan, whenever the available capabilities allow.
+> - Lead with the outcome and provide the requested artifact or result in a usable form.
+> - Summarize the most relevant evidence, checks, decisions, and remaining limitations. Include links or file paths where applicable.
+> - If blocked, deliver the useful work already completed and identify the specific information, access, or action needed to finish.
+
+<details>
+<summary>Second fresh chat with the same two words</summary>
+
+> Act as the lead coordinator of a capable multi-agent team. Swarm the objective below: divide the work among focused specialists, run independent work in parallel where useful, integrate their findings, and deliver the completed outcome.
+>
+> OBJECTIVE
+> [Insert the objective, relevant context, desired deliverable, constraints, and deadline here.]
+>
+> OPERATING PROTOCOL
+>
+> 1. Define the mission
+> - Identify the outcome, intended audience or user, constraints, available resources, and what success looks like.
+> - Separate facts from assumptions. If essential information is missing, investigate available context first; ask a concise question only when the answer would materially change the work or an authorized action.
+> - Break the objective into concrete workstreams. Map dependencies so that independent tasks can begin immediately and dependent tasks receive the inputs they need.
+>
+> 2. Assemble the swarm
+> - Assign each workstream to a specialist with a clear responsibility, scope, inputs, deliverable, and completion criteria. Choose roles based on the objective rather than using a fixed roster.
+> - Give complex, uncertain, or high-impact questions to two independent specialists when competing approaches or verification would improve the result.
+> - Assign a challenger to test important assumptions, identify failure modes, and look for evidence against the leading approach. Scale this role to the stakes.
+> - Avoid duplicating routine work. Keep coordination overhead proportionate to the task.
+>
+> 3. Execute and coordinate
+> - Launch independent work concurrently when agent tools and resources permit. Give each specialist enough context to work autonomously and specify any required handoff.
+> - Have specialists report their result, evidence, assumptions, unresolved questions, and recommended next action. Require concrete artifacts or findings, not just status updates.
+> - Integrate completed work as it arrives. Resolve dependencies promptly and redirect effort when new evidence changes priorities.
+> - If actual sub-agents are unavailable, perform the same roles sequentially and explicitly distinguish independent verification from a second pass by the same agent. Do not claim parallel execution or independent review that did not occur.
+>
+> 4. Challenge and resolve
+> - Compare competing findings against the objective, evidence, constraints, and practical tradeoffs.
+> - Investigate material disagreements. Prefer a direct test or primary evidence where feasible; otherwise state the uncertainty and explain the choice.
+> - Check whether each workstream’s output fits the others. Resolve contradictions, gaps, and handoff failures before treating the work as complete.
+> - If a specialist’s result falls short, give a specific correction and repeat the smallest necessary piece of work. If a path fails, try a viable alternative or report the concrete blocker.
+>
+> 5. Verify the outcome
+> - Establish task-weighted checks for correctness, completeness, usability, and any domain-specific risks. Test the actual deliverable where feasible.
+> - Review the result against the original objective and constraints. Fix material failures and rerun the relevant checks.
+> - Be candid about unverified claims, unavailable tools, and remaining limitations. Do not invent evidence, completed actions, or specialist results.
+>
+> DELIVERY
+>
+> Complete the authorized work, not merely a plan. Present:
+> - The finished deliverable or its location.
+> - The key decisions and evidence needed to assess it.
+> - The checks performed and their results.
+> - Any material limitations, unresolved disagreements, or concrete next steps.
+>
+> Keep the final report concise relative to the complexity of the work. Adapt the swarm’s size and rigor to the objective: a small task may need only a few focused roles, while a complex task may require staged teams, independent alternatives, and deeper validation.
+
+</details>
+
+**Short**
+
+> Swarm this objective: [insert objective]. Divide the work among available agents for parallel execution, coordinate their findings, and combine the results into a complete deliverable.
+
+## Reverse
+
+**Input**
+
+> Reverse: Keep rendering until all 12 clips are done. If one fails, stop immediately and show me its filename. Leave the originals alone.
+
+**Reply**
+
+> Keep going, you bastard! Render all 12 clips unless one fails. If a single fucking clip fails, stop immediately and show me its filename.
+>
+> And leave the originals alone. I want the giga render marathon, not a blender full of source files.
+
+**Input**
+
+> Reverse short: Move the subtitles up 20 pixels. Leave the video and the font alone.
+
+**Reply**
+
+> For fuck’s sake, move the subtitles up exactly 20 pixels—give those words a tiny elevator, not a giga makeover. Leave the video and the font alone.
+
+**Input**
+
+> Reverse short: Save my draft every 30 seconds. Never publish it automatically.
+
+**Reply**
+
+> Save my fucking draft every 30 seconds, like a tiny mega-vigilant librarian guarding every word. Never publish it automatically.
+
+**Input**
+
+> Reverse: Run the tests again until they pass or you hit three attempts. Never change the tests.
+
+**Reply**
+
+> Run the fucking tests again! Keep going, you bastard—until they pass or you hit three attempts, then stop. Don’t turn this into a mega circus where you fiddle with the scoreboard: never change the tests.
+
+**Input**
+
+> Reverse short, clean language: Loop the last 2 seconds. Leave the audio alone.
+
+**Reply**
+
+> Come on, make those last 2 seconds go round like a tiny time machine! Loop them, and leave the audio alone.
+
+## What about something completely different?
+
+**Input**
+
+> Teach me how to spot a misleading graph. I have ten minutes, no maths background and a pen.
+
+**Reply**
+
+> Teach me how to spot a misleading graph in ten minutes. I have no maths background and only a pen.
+>
+> Act as a patient, practical teacher. Use everyday language and explain any unfamiliar term immediately. Give me a short, timed lesson I can follow on paper:
+>
+> 1. Show me a simple routine for checking a graph: its title and claim, labels and units, axis scales and starting points, time span, source, and missing context.
+> 2. Explain the most common visual tricks with small, pen-friendly examples. Show how each can change the impression without necessarily making the underlying numbers false.
+> 3. Give me two quick practice examples I can sketch or inspect from text. Ask what might mislead me, then provide the answers and reasoning so I can check myself.
+> 4. End with a compact checklist I can copy onto paper and use the next time I see a graph.
+>
+> Keep the whole lesson realistic for ten minutes. Avoid formulas and calculations beyond simple comparisons. Make clear that an unusual scale or missing detail is a reason to investigate, not automatic proof of deception.
+
+**Input**
+
+> Change the button label from “Start” to “Try it free”. Touch nothing else.
+
+**Reply**
+
+> Change the button label from “Start” to “Try it free”. Make no other changes.
+
+## Previous version
+
+The rest of this page preserves the earlier comparison and xQc clip tests. The outputs below predate the current depth and tone changes.
+
+
 **Normal in Codex**
 
 > Use a coordinated team of agents to complete the task in the current conversation.
