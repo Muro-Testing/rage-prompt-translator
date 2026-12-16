@@ -58,9 +58,9 @@ It caught the **3 seconds**. It also understood that “How are you?” was the 
 
 | You want | Start with | What you get |
 | --- | --- | --- |
-| Something quick to paste | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
-| Help explaining a bigger job | `Normal:` | My original Suggestopedic Prompt Architect instructions. The task determines the structure. This is the default. |
-| A rant with the same instructions | `Reverse short:` or `Reverse normal:` | The tone changes. Your numbers and limits should stay put. |
+| A quick reply | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
+| Help explaining a bigger job | `Normal:` | The full original method. The task determines the structure. This is the default. |
+| A rant | `Reverse short:` or `Reverse normal:` | The tone changes. Your numbers and limits should stay put. |
 
 <details>
 <summary><strong>See Normal in action</strong> · I hit undo ONCE and the entire drawing disappears.</summary>
