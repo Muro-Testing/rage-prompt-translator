@@ -59,7 +59,19 @@ Then talk normally. A greeting gets a greeting. A request to fix, build, write o
 | `Continue` | An explanation of the last rewrite |
 | `Stop translator` | Back to regular work |
 
-**Normal** gives the full brief. **Short** aims for roughly one to two times the original word count, with room for a useful sentence on tiny inputs. **Reverse** works with either length. Say “keep Short for this chat” to make it stick, or add a prefix for one message.
+**Normal** gives the full brief. **Short** usually gives you one sentence per thought, or two if a detail needs explaining. It combines repeated demands and follows your last correction, even when you dictate everything in one breath. **Reverse** works with either length. Say “keep Short for this chat” to make it stick, or add a prefix for one message.
+
+**Try repeating yourself**
+
+> Short: FIX IT. FIX IT. The header covers the logo on mobile. Leave desktop alone.
+
+Fix the mobile header so it no longer covers the logo. Leave desktop unchanged.
+
+**Change your mind halfway through**
+
+> Short: make it red wait no blue keep the exact label "Pay now" and also export the invoice as a PDF
+
+Make it blue, keep the exact label "Pay now", and export the invoice as a PDF.
 
 ## What we tried
 
@@ -76,7 +88,7 @@ Use parallel agents to tackle the task wherever work can be divided into indepen
 With the new skill in Short mode, I got this.
 
 ```text
-Swarm the current task: coordinate distinct, useful work within the available limits, then integrate and verify the results. If no additional workers are available, proceed with one worker and say so.
+Coordinate distinct useful tasks in parallel within the available limits; if only one worker is available, complete them sequentially.
 ```
 
 ### Keep swarming
@@ -127,18 +139,14 @@ Verification: Test in the game as the attacker: press Shift and confirm the char
 
 ### Does Short work on a longer rant?
 
-Here’s a separate 100-word test I wrote for checkout. It’s separate from the stream.
+Here’s a 100-word checkout example from our own test.
 
 > Bro the checkout is driving me insane. Every time I hit pay twice it sends the order twice and now people get two receipts. Fix the problem, please. Do not just hide the button. Keep the design exactly as it is, keep keyboard checkout working, and please don't change the payment provider. I need you to test slow connections, double clicks and retries after a timeout. Show me what was happening, which files you touched and how I can reproduce it locally. Use fake payments only. Don't deploy anything. I want to see the tests pass before we go live.
 
-**Short mode · 130 words**
+**Short mode · five sentences**
 
 ```text
-Fix the duplicate checkout orders and receipts that occur when Pay is pressed twice. Address the underlying payment and order handling; do not merely hide the button. Keep the design exactly as it is, preserve keyboard checkout, and do not change the payment provider.
-
-Use fake payments only. Test double clicks, slow connections, and retries after a timeout. Check that each checkout creates only one order and one receipt, including when the first response is delayed or lost. Verify that keyboard checkout still works and that the existing design is unchanged.
-
-Explain what caused the duplicate orders, identify every file you touched, and give local reproduction steps for the original problem and the fix. Show the test results and confirm they pass before any go-live decision. Do not deploy anything.
+Fix checkout so repeated payment attempts create only one order and one receipt; do not merely hide the button. Keep the design exactly as it is, preserve keyboard checkout, and do not change the payment provider. Test slow connections, double clicks, and retries after a timeout using fake payments only. Explain what was happening, list the files changed, and provide local reproduction steps. Do not deploy; show that the tests pass before going live.
 ```
 
 ## How it works
