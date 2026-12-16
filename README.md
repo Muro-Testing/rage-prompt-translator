@@ -3,9 +3,13 @@
 Ever asked AI to move the subtitles and somehow the whole video moved? 😂
 
 ```diff
-- BRO I SAID MOVE THE SUBTITLES UP.
-- NOT THE WHOLE VIDEO. Leave the font alone.
-+ Move the subtitles up without moving the video.
+- BRO I SAID MOVE
+- THE SUBTITLES UP.
+- NOT THE WHOLE VIDEO.
+- Leave the font alone.
+
++ Move the subtitles up
++ without moving the video.
 + Leave the font unchanged.
 ```
 
@@ -103,16 +107,21 @@ Copy-Item ./rage-prompt-translator/rage-prompt-translator $target -Recurse
 
 ## Try it in Codex
 
-Copy this whole line into a new chat.
+Copy this whole block into a new chat.
 
 ```text
-$rage-prompt-translator Short: BRO I SAID MOVE THE SUBTITLES UP. NOT THE WHOLE VIDEO. Leave the font alone.
+$rage-prompt-translator Short:
+BRO I SAID MOVE THE SUBTITLES UP.
+NOT THE WHOLE VIDEO.
+Leave the font alone.
 ```
 
 Want to keep talking without typing the skill name every time? Send this once.
 
 ```text
-$rage-prompt-translator Start translator. Keep Short mode for this chat.
+$rage-prompt-translator
+Start translator.
+Keep Short mode for this chat.
 ```
 
 Say `Continue` to ask why it rewrote something, or `Stop translator` to go back to regular work. The setting stays in that chat. If your app misses a request, call the skill by name again.
