@@ -1,0 +1,65 @@
+# From “SWARM IT” to a roll in a game
+
+[Back to Rage Prompt Translator](README.md)
+
+## Earlier tests with the original plugin and the skill
+
+I ran the original plugin instructions locally through Codex, then tried the new skill on the same inputs. The original test requested up to 120 words per rewrite. Below are the prompt bodies, without the plugin's follow-up invitation. These examples test the translation. We didn't run a swarm or build the game.
+
+### Two words
+
+My input was `SWARM IT`. Here’s what the original plugin returned on this run.
+
+> Use parallel agents to tackle the task wherever work can be divided into independent, useful subtasks. First identify the objective, available context, and dependencies. Delegate distinct responsibilities with clear deliverables, then integrate the results into one coherent outcome. Resolve conflicts, check for gaps, and verify the final work against the original objective. Keep dependent steps sequential and avoid duplicate effort. If parallel agents are unavailable, proceed efficiently with the same division of work and state that limitation.
+
+With the new skill in Short mode, I got this.
+
+> Coordinate distinct useful tasks in parallel within the available limits; if only one worker is available, complete them sequentially.
+
+### Keep swarming
+
+[xQc at 2:23](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=143s) in Matthew Berman’s breakdown.
+
+> Keep swarming. I WANT EVERYTHING SWARMED.
+
+<details><summary>Original plugin output</summary>
+
+> Continue using parallel agents throughout the task. Actively look for every meaningful opportunity to divide research, implementation, review, and verification into independent workstreams. Give each agent a specific scope and deliverable; coordinate dependencies and prevent unnecessary overlap. Integrate their findings as they arrive, resolve disagreements using evidence, and continue delegating until the objective is complete. Keep inherently dependent steps sequential. If agent capacity is limited, prioritize the highest-impact parallel work and use available capacity continuously.
+
+</details>
+
+**Normal mode**
+
+> Continue the existing work and coordinate distinct, useful parts of the remaining task across available workers within the current limits. Give each worker a clear scope, reconcile their results, and integrate and verify the outcome. If additional workers are unavailable, continue with a single worker and report that limitation honestly rather than claiming the work was swarmed.
+
+### The roll
+
+[At 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s), xQc starts recording himself to show how his attacker should roll when he presses Shift. I used the longer spoken passage through 15:59, including the repeated words, as transcribed in the automatic captions. This is a summary of that input. The test used text alone.
+
+<details><summary>Original plugin output</summary>
+
+> Help me implement a player-controlled attacker character. I have a recorded roll motion that I want the character to perform when I press Shift during gameplay.
+>
+> First, explain how to capture or import the motion as an animation, attach it to the attacker character, and set it up in the game’s animation system. Then show how to bind Shift to play the roll animation, including any necessary movement or collision handling. Provide practical, step-by-step instructions and working code appropriate to my game engine.
+>
+> Ask which engine and motion-capture method I’m using if those details are needed before giving engine-specific steps. State any assumptions clearly.
+
+</details>
+
+**Normal mode**
+
+> Goal: In the game, make my character roll when I press Shift, matching the motion I demonstrate in my recording. I am the attacker in the game.
+>
+> Implementation: Use the recording as the target for the roll's movement and timing. If the recording is not available, ask me to provide it before choosing or changing the animation. Connect the demonstrated roll to the Shift key while preserving existing game controls and behavior outside this change.
+>
+> Verification: Test in the game as the attacker: press Shift and confirm the character rolls. Compare the resulting motion and timing against the recording. A roll that triggers successfully but looks different from the demonstration does not meet the goal; adjust it and check again.
+
+### Does Short work on a longer rant?
+
+Here’s a 100-word checkout example from our own test.
+
+> Bro the checkout is driving me insane. Every time I hit pay twice it sends the order twice and now people get two receipts. Fix the problem, please. Do not just hide the button. Keep the design exactly as it is, keep keyboard checkout working, and please don't change the payment provider. I need you to test slow connections, double clicks and retries after a timeout. Show me what was happening, which files you touched and how I can reproduce it locally. Use fake payments only. Don't deploy anything. I want to see the tests pass before we go live.
+
+**Short mode · five sentences**
+
+> Fix checkout so repeated payment attempts create only one order and one receipt; do not merely hide the button. Keep the design exactly as it is, preserve keyboard checkout, and do not change the payment provider. Test slow connections, double clicks, and retries after a timeout using fake payments only. Explain what was happening, list the files changed, and provide local reproduction steps. Do not deploy; show that the tests pass before going live.
