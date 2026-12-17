@@ -27,6 +27,12 @@ $rage-prompt-translator SWARM IT
 
 In my first ChatGPT test I got ten specialist roles. Early on, the Codex version gave me a paragraph about dividing up the work. Now it asks who owns each part, what happens when two agents disagree and how to check the final result. [Compare two fresh runs](EXAMPLES.md#swarm-it).
 
+## What if the request is already calm?
+
+Try `Reverse: Build me a local website.` It pushes the agent to compare designs, test the first action on a phone and fix the weakest interaction. Normal looks for useful ideas you might have missed. Both keep exact limits. Short still works sentence by sentence.
+
+[Compare both villa prompts, a five-minute maths lesson and a strict edit](CREATIVE-TESTS.md)
+
 ## Earlier tests with xQc’s actual words
 
 [Watch xQc come up with the translator idea](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=874s) · [How my prompt generator works](#the-prompt-generator)
