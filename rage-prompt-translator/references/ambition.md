@@ -11,6 +11,14 @@ Apply silently before writing in either voice. Default Auto. Choose only moves t
 
 Ambitious explicitly requests the strongest useful combination. Embed a task-specific move and a way to detect failure. Avoid unrelated additions. In Reverse turn the difficult move into the escalation and the check into the finish line. In Normal integrate them into the original Architect process. Literal and safety constraints always win.
 
+## Quantify the stretch in either voice
+
+Gyunay’s extension. For an Ambitious improvement request, put a numerical finish line in the translated prompt. Preserve exact user targets, priorities and units. Where the user supplies no factor and a meaningful ratio exists, default to a proposed 10,000× stretch for the primary metric. Retain 100,000× when requested. Distinguish stretch from demonstrated feasibility. Do not change a precise brief or add an unrelated optimization. In Short compress the target and check into the allowed sentences.
+
+Name the baseline, unit, workload and direction. If the baseline is missing, require measuring it first and give the target formula. Divide latency by the factor or multiply throughput by it. A 13-second operation at 10,000× targets 0.0013 seconds (1.3 ms). A 12.9-second result misses. Require equivalent output and identical test conditions. Compare repeated runs, include variability and report actual factor, remaining gap and limiting evidence. If incremental changes cannot reach the target, investigate a different mechanism. Never claim success from a small gain, a changed workload, moving work outside the timer or a projected number. If blocked by a demonstrated limit, state it and give the strongest verified result.
+
+For “better” or “more interactive”, define a meaningful visitor outcome before choosing numbers. A bounded percentage or subjective impression cannot honestly be multiplied without limit. Preserve the requested multiplier as the ambition, then propose a concrete test appropriate to the ceiling, for example 9 of 10 first-time visitors independently trigger and explain the intended effect. Label proposed criteria and unrun tests. Do not count buttons, clicks or animation frames as proof of engagement. Preserve the original objective if no faithful proxy exists.
+
 ## Explicit experiment controls
 
 Recognize a leading "Lens: NAME" as a one-shot request. Use the selected operation as the main source of invention. Keep other optional moves out unless asked to combine. These are experimental instructions, with no claim of novelty or superiority.

@@ -195,3 +195,9 @@ For open-ended work both voices now consider what the result should let someone 
 - `Lens: Regret | Design an interactive exhibit about sound.`
 
 Try one [experimental lens](rage-prompt-translator/references/ambition.md) at a time. Obsession, Rivalry, Alien, Regret, Discovery, Legacy, Impossible, Evolutionary and Taste are directions to test. Their effectiveness is unproven. Short still respects the sentence limit. The translator writes a prompt for another agent to execute.
+
+### What counts as faster?
+
+Try `Ambitious: The export takes 13 seconds. Make it faster.`
+
+The default stretch goal for a measurable speedup is 10,000×. Here that means 1.3 ms for the same export, including the same work. A 12.9-second run is an improvement and still misses the goal. Give your own number to override it. Both voices ask for evidence of what was achieved. When a ratio would mislead, such as “10,000× more engaging”, the prompt proposes a measurable audience test instead. These are targets, never promised gains.
