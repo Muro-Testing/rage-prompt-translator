@@ -185,3 +185,13 @@ That’s what the generator looks for. It works out what you’re trying to do, 
 [Watch the roll at 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · [Compare the replies](EXAMPLES.md) · [Open the skill](rage-prompt-translator/SKILL.md)
 
 Built by **Gyunay Aliev**. Independent project inspired by xQc’s streams. No affiliation or endorsement.
+
+## Ambitious prompting
+
+For open-ended work both voices now consider what the result should let someone do, what evidence could test it and which other field might have a useful technique. Adapted from [Felix Rieseberg’s article](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/). Keep your usual brief or explicitly request a stronger push.
+
+- `Ambitious: Design an interactive exhibit about sound.`
+- `Reverse Ambitious: Design an interactive exhibit about sound.`
+- `Lens: Regret | Design an interactive exhibit about sound.`
+
+Try one [experimental lens](rage-prompt-translator/references/ambition.md) at a time. Obsession, Rivalry, Alien, Regret, Discovery, Legacy, Impossible, Evolutionary and Taste are directions to test. Their effectiveness is unproven. Short still respects the sentence limit. The translator writes a prompt for another agent to execute.

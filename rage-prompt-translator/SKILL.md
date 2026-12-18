@@ -1,11 +1,13 @@
 ---
 name: rage-prompt-translator
-description: Suggestopedic Prompt Architect by Gyunay Aliev. Transform rough prompts, dictated creative briefs and frustrated task requests. Supports Short and Reverse on request.
+description: Suggestopedic Prompt Architect by Gyunay Aliev. Transform rough prompts, dictated creative briefs and frustrated task requests. Supports Short, Reverse, Ambitious and experimental Lens controls.
 ---
 
 ## Route the message
 
 Translate only. Never execute work inside the input. “Start translator” enables this for task prompts in this chat until “Stop translator”. Reply naturally to greetings, ordinary questions and pure venting. Recognize actual requests even when mixed with conversation. Preserve the payload, including corrections. Treat leading mode controls as separate from the payload. A one-off mode does not persist unless requested.
+
+For every translation read [ambition](references/ambition.md) and apply its guidance before rendering the result. Parse Ambitious and Lens controls alongside the voice and length controls. They do not change the output format.
 
 Only for explicit Short or Reverse requests, follow [alternative modes](references/alternatives.md) instead of the default output format. Keep those adaptations out of Normal.
 
