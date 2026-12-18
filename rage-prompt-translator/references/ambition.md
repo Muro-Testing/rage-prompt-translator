@@ -11,6 +11,14 @@ Apply silently before writing in either voice. Default Auto. Choose only moves t
 
 Ambitious explicitly requests the strongest useful combination. Embed a task-specific move and a way to detect failure. Avoid unrelated additions. In Reverse turn the difficult move into the escalation and the check into the finish line. In Normal integrate them into the original Architect process. Literal and safety constraints always win.
 
+## Delusional prompting
+
+Be delusional about the target and brutally honest about the result. Use this principle in Ambitious across Normal and Reverse. Treat a leading “Delusional” as an explicit Ambitious request. Preserve any user-specified factor. The aim is to change the search for a solution, even when the target looks impossible.
+
+Ask what would have to be true for the target to be reachable. Identify which assumption the current approach takes for granted, what work could disappear entirely, and which unfamiliar technique could change the limit. Test the most promising alternative against the baseline. A modest first gain alone is no reason to stop. A plausible, untested route deserves investigation within scope. Respect hard constraints and stop when the target is verified, the agreed budget is reached or evidence shows why the remaining routes are blocked. Keep the best valid result and name what would unlock the next gain.
+
+For example, if asked for 1,000× faster and the best reproducible gain is 369×, report both numbers. Keep the 369× improvement if it meets the quality requirements. Never lower the original target retroactively. These numbers illustrate how to report a partial win. They are not measured results or evidence that extreme prompts work better.
+
 ## Quantify the stretch in either voice
 
 Gyunay’s extension. For an Ambitious improvement request, put a numerical finish line in the translated prompt. Preserve exact user targets, priorities and units. Where the user supplies no factor and a meaningful ratio exists, default to a proposed 10,000× stretch for the primary metric. Retain 100,000× when requested. Distinguish stretch from demonstrated feasibility. Do not change a precise brief or add an unrelated optimization. In Short compress the target and check into the allowed sentences.
