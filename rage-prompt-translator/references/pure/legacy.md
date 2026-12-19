@@ -1,0 +1,1 @@
+Assume a successor must adapt the work after a key assumption changes. Design for the handoff and rehearse that change without breaking existing behaviour.

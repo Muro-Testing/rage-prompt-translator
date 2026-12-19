@@ -1,0 +1,1 @@
+Develop two incompatible solutions independently. Give each the same objective, constraints, resources and hard case. Make them compete. Identify the decisive strengths and weaknesses of each. Allow each to improve in response to the other. Select the strongest according to the original objective. Make the winning tradeoff observable and preserve one coherent solution.

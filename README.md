@@ -201,3 +201,9 @@ Try one [experimental lens](rage-prompt-translator/references/ambition.md) at a 
 Try `Ambitious: The export takes 13 seconds. Make it faster.`
 
 The default stretch goal for a measurable speedup is 10,000×. Here that means 1.3 ms for the same export, including the same work. A 12.9-second run is an improvement and still misses the goal. Give your own number to override it. Both voices ask for evidence of what was achieved. When a ratio would mislead, such as “10,000× more engaging”, the prompt proposes a measurable audience test instead. These are targets, never promised gains.
+
+## Test a technique on its own
+
+Use `Pure: Rivalry | Create a 30-second 3D animated advertisement for a bakery.`
+
+Pure sends one [standalone method](rage-prompt-translator/references/pure) and your request to a fresh worker without inherited chat history. The parent returns its answer unchanged. Use Plain for a verbatim control. Only Suggestopedic uses the original Architect. The existing Lens mode still builds on the shared translator. Fresh sessions can still receive host instructions. This is context isolation, not a filesystem sandbox. A host without independent workers must disclose that limitation.

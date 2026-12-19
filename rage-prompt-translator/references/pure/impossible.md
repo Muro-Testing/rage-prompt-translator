@@ -1,0 +1,1 @@
+Identify an apparently incompatible pair of desirable outcomes. Test a workaround against both. Respect hard limits and report the achievable boundary if it fails.

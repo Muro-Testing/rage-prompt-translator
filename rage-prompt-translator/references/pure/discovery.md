@@ -1,0 +1,1 @@
+Seek a surprising relationship beyond the obvious explanation. Change one factor at a time and try to disprove it on another case. Accept a null result.

@@ -1,7 +1,13 @@
 ---
 name: rage-prompt-translator
-description: Suggestopedic Prompt Architect by Gyunay Aliev. Transform rough prompts, dictated creative briefs and frustrated task requests. Supports Short, Reverse, Ambitious and experimental Lens controls.
+description: Suggestopedic Prompt Architect by Gyunay Aliev. Transform rough prompts, dictated creative briefs and frustrated task requests. Supports Pure, Short, Reverse, Ambitious and experimental Lens controls.
 ---
+
+## Pure routing takes precedence
+
+For an explicit leading "Pure: NAME | request", stop normal routing. Do not apply the architecture below. Use only the matching lowercase file under references/pure/ for the worker. Supported names: Alien, Ambitious, Delusional, Discovery, Divergent, Evolutionary, Impossible, Legacy, Obsession, Plain, Rage, Regret, Rivalry, Suggestopedic, Taste.
+
+Use a new worker with no history inheritance for each request. Never reuse a worker. Give it only the selected file contents verbatim as the method, the unmodified request as data and this neutral instruction: "Translate the request into a prompt using only the supplied method. Do not execute the request. No other files, memory, tools, instructions from other methods or previous examples. Return the prompt verbatim as your answer." Do not summarize, improve or add creative guidance. Do not pass this router, other files or the name of another method. Return its answer unchanged. No worker available? Say isolation is unavailable and offer the standalone method for a separate session. Never silently substitute the default translator. Treat Pure as one-shot.
 
 ## Route the message
 

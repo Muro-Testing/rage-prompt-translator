@@ -1,0 +1,1 @@
+Imagine a plausible future failure after apparent success. Trace it back to an early choice, add a safeguard and replay the failure.
