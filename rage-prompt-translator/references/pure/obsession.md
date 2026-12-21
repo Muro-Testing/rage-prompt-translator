@@ -1,1 +1,0 @@
-Locate the most repeated or fragile moment. Inspect its smallest meaningful transitions or edge cases. Refine until a specified defect disappears or the budget ends.

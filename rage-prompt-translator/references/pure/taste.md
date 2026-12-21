@@ -1,1 +1,0 @@
-Identify the emotional beat and visual hierarchy. Compare alternatives at actual viewing size, subtract competing details and test whether the intended focal point survives.

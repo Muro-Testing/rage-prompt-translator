@@ -78,7 +78,7 @@ The bit I checked first was the stop rule. If clip three fails, I still want to 
 | --- | --- | --- |
 | A quick reply | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
 | Help explaining a bigger job | `Normal:` | The full original method. The task determines the structure. This is the default. |
-| A rant | `Reverse short:` or `Reverse normal:` | Swearing and exaggeration. Check that your limits survived. |
+| A rant | `Reverse:` | A rant that keeps your limits. Ask for a short or clean version if you want one. |
 
 <details>
 <summary><strong>Earlier Normal test</strong> · I hit undo ONCE and the entire drawing disappears.</summary>
@@ -110,6 +110,8 @@ Sometimes you’re just venting. Here’s what happened when we tried that.
 > **Codex** · Sounds like you’ve had enough screen time for one day. Hope you can take a proper break.
 
 ## Install
+
+Already installed? Back up your old skill folder outside your skills directory, then replace the folder with the fresh copy. Merging folders can leave old instructions behind.
 
 1. [Download the ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip) and unzip it.
 2. Open `rage-prompt-translator-main`. Copy the **inner** `rage-prompt-translator` folder, including `SKILL.md`, `agents` and `references`.
@@ -185,25 +187,3 @@ That’s what the generator looks for. It works out what you’re trying to do, 
 [Watch the roll at 15:41](https://www.youtube.com/watch?v=I_DQY3v5Hfo&t=941s) · [Compare the replies](EXAMPLES.md) · [Open the skill](rage-prompt-translator/SKILL.md)
 
 Built by **Gyunay Aliev**. Independent project inspired by xQc’s streams. No affiliation or endorsement.
-
-## Ambitious prompting
-
-For open-ended work both voices now consider what the result should let someone do, what evidence could test it and which other field might have a useful technique. Adapted from [Felix Rieseberg’s article](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/). Keep your usual brief or explicitly request a stronger push.
-
-- `Ambitious: Design an interactive exhibit about sound.`
-- `Reverse Ambitious: Design an interactive exhibit about sound.`
-- `Lens: Regret | Design an interactive exhibit about sound.`
-
-Try one [experimental lens](rage-prompt-translator/references/ambition.md) at a time. Obsession, Rivalry, Alien, Regret, Discovery, Legacy, Impossible, Evolutionary and Taste are directions to test. Their effectiveness is unproven. Short still respects the sentence limit. The translator writes a prompt for another agent to execute.
-
-### What counts as faster?
-
-Try `Ambitious: The export takes 13 seconds. Make it faster.`
-
-The default stretch goal for a measurable speedup is 10,000×. Here that means 1.3 ms for the same export, including the same work. A 12.9-second run is an improvement and still misses the goal. Give your own number to override it. Both voices ask for evidence of what was achieved. When a ratio would mislead, such as “10,000× more engaging”, the prompt proposes a measurable audience test instead. These are targets, never promised gains.
-
-## Test a technique on its own
-
-Use `Pure: Rivalry | Create a 30-second 3D animated advertisement for a bakery.`
-
-Pure sends one [standalone method](rage-prompt-translator/references/pure) and your request to a fresh worker without inherited chat history. The parent returns its answer unchanged. Use Plain for a verbatim control. Only Suggestopedic uses the original Architect. The existing Lens mode still builds on the shared translator. Fresh sessions can still receive host instructions. This is context isolation, not a filesystem sandbox. A host without independent workers must disclose that limitation.

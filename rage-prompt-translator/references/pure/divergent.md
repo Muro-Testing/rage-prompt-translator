@@ -1,1 +1,0 @@
-Predict ten likely responses, temporarily exclude their common devices, explore five fundamentally different directions and choose one surprising yet understandable idea.

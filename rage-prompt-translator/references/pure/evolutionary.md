@@ -1,1 +1,0 @@
-Generate distinct variants, score against a common test, mutate the strongest, and retest on a held-out case. Bound iterations and stop on a plateau.

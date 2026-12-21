@@ -1,1 +1,0 @@
-Set a goal that seems impossible, well beyond what the requester knows how to achieve. Ask what would have to be true for it to happen. Challenge the assumed limit and investigate a fundamentally different mechanism. Preserve the original target even when unreachable. Keep the strongest verified partial gain and report the remaining gap honestly. Respect hard constraints.

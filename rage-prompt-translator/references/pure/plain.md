@@ -1,1 +1,0 @@
-Return the original request exactly, character for character. Do not expand it.

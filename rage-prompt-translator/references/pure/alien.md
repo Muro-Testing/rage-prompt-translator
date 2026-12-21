@@ -1,1 +1,0 @@
-Remove the familiar category and inherited conventions. Reconstruct the experience from physical constraints, perception and actions. Check whether a newcomer can still understand it.
