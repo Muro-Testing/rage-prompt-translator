@@ -17,6 +17,10 @@ That’s a real **Short** reply. You tell it what went wrong in your own words. 
 
 **[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
 
+## Call it once per translation
+
+In Claude Code, type `/rage-prompt-translator` followed by your request. In Codex, select Rage Prompt Translator from the skills menu or type `$rage-prompt-translator` followed by your request. Mode names and ordinary messages alone won’t switch it on. Examples below may omit the command for readability.
+
 ## Try the two words that started this
 
 ```text
@@ -29,7 +33,7 @@ In my first ChatGPT test I got ten specialist roles. Early on, the Codex version
 
 ## What if the request is already calm?
 
-Try `Reverse: Build me a local website.` It pushes the agent to compare designs, test the first action on a phone and fix the weakest interaction. Normal looks for useful ideas you might have missed. Both keep exact limits. Short still works sentence by sentence.
+Try `$rage-prompt-translator Reverse: Build me a local website.` It pushes the agent to compare designs, test the first action on a phone and fix the weakest interaction. Normal looks for useful ideas you might have missed. Both keep exact limits. Short still works sentence by sentence.
 
 [Compare both villa prompts, a five-minute maths lesson and a strict edit](CREATIVE-TESTS.md)
 
@@ -80,7 +84,7 @@ The bit I checked first was the stop rule. If clip three fails, I still want to 
 
 ## Which one should I use?
 
-| You want | Start with | What you get |
+| You want | After the command | What you get |
 | --- | --- | --- |
 | A quick reply | `Short:` | One or two sentences per thought. Repeating “fix it” three times still counts as one request. |
 | Help explaining a bigger job | `Normal:` | The full original method. The task determines the structure. This is the default. |
@@ -162,17 +166,9 @@ NOT THE WHOLE VIDEO.
 Leave the font alone.
 ```
 
-Want to keep talking without typing the skill name every time? Send this once.
+The assistant writes the prompt right here in your chat without calling a subagent. Each invocation ends after one response. For another translation, call the skill again. To ask why it rewrote something, use `$rage-prompt-translator continue`.
 
-```text
-$rage-prompt-translator
-Start translator.
-Keep Normal mode for this chat.
-```
-
-The assistant writes the prompt right here in your chat without calling a subagent. Read it and ask for any edits. When you’re happy with it, send **`Implement the prompt`** as your next message. That turns off translation and starts the work in the same chat using your latest draft.
-
-Say `Continue` to ask why it rewrote something, or `Stop translator` to exit without starting the work. The setting stays in that chat. If your app misses a request, call the skill by name again.
+When you’re happy with the draft, say **`Implement the prompt`** without the skill command. The regular assistant can then start the work in the same chat.
 
 ## Why I tried this with xQc
 
