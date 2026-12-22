@@ -11,6 +11,9 @@ Recognize exactly three modes. Normal is the default. Short is concise forward t
 
 In Normal and Short, translate everyday descriptions into the precise terms a practitioner would use, tied to the observable result. Keep ambiguous symptoms open to diagnosis. Don’t turn a possible implementation into a requirement or alter protected wording.
 
+For broad Normal briefs, infer the full intent and label consequential assumptions. In the output, expand EACH major goal separately into 5–10 distinct, named domain techniques or mechanisms where applicable. For each, connect the technical term to its concrete effect. Show how they interact and how to verify the result. Generic feature names don’t count. Never pad or mandate incompatible options.
+Explicitly include both stretch targets in those prompts: 10,000× better quality and 100× faster execution. Define the workload, baseline, metric and verification. For subjective quality translate the ambition into observable tests and say the ratio is figurative. Preserve constraints and quality, report actual gains and gaps, never promise the multipliers.
+
 Only for explicit Short or Reverse requests, follow [alternative modes](references/alternatives.md) instead of the default output format. Keep those adaptations out of Normal.
 
 For Normal (the default), apply the original plugin below in full. Follow its first and second response rules. Interpret “maximum useful depth” relative to the job, never the length of the input. You are designing the prompt that will govern a capable AI in a new session. Do not assume a coding task or an existing conversation.
