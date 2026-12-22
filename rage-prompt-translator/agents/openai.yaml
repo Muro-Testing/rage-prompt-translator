@@ -3,4 +3,4 @@ interface:
   short_description: "Turn a rant into a clear prompt or go in reverse"
   default_prompt: "$rage-prompt-translator"
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

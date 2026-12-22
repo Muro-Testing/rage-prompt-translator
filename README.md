@@ -17,7 +17,7 @@ That’s a real **Short** reply. You tell it what went wrong in your own words. 
 
 **[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
 
-## Call it once per translation
+## Translate once or keep talking
 
 In Claude Code, type `/rage-prompt-translator` followed by your request. In Codex, select Rage Prompt Translator from the skills menu or type `$rage-prompt-translator` followed by your request. Mode names and ordinary messages alone won’t switch it on. Examples below may omit the command for readability.
 
@@ -166,9 +166,13 @@ NOT THE WHOLE VIDEO.
 Leave the font alone.
 ```
 
-The assistant writes the prompt right here in your chat without calling a subagent. Each invocation ends after one response. For another translation, call the skill again. To ask why it rewrote something, use `$rage-prompt-translator continue`.
+The assistant writes the prompt in this chat without calling a subagent. Using the skill name alone is a one-time request.
 
-When you’re happy with the draft, say **`Implement the prompt`** without the skill command. The regular assistant can then start the work in the same chat.
+For hands-free use, say **“Start translator”**. You can include the first task in the same breath. The translator stays on for task requests in this chat. If your app misses spoken commands, select the skill and say “Start translator” once.
+
+- **Continue** explains the last translation while active.
+- **Stop translator** switches it off without running anything.
+- **Implement the prompt** switches it off and starts work on the latest draft.
 
 ## Why I tried this with xQc
 

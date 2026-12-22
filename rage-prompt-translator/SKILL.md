@@ -1,14 +1,15 @@
 ---
 name: rage-prompt-translator
-disable-model-invocation: true
-description: Explicit invocation only. Translate a rant, rough brief or correction into a clear AI prompt, or turn a calm request into a rage prompt. Use Normal for detail, Short for brevity and Reverse for a rant.
+description: Use only for a direct “start translator” command (spoken or typed), an explicit Rage Prompt Translator invocation, or a task in an active translator session in this chat. Never activate from tone, ordinary requests, mode labels or discussion of the command.
 ---
 
 ## Route the message
 
-Run only when the user explicitly invokes this skill by name in the current message through the skill picker, /rage-prompt-translator or the host’s equivalent explicit skill command ($rage-prompt-translator in Codex). A quoted command, a mention in prose, earlier activation, “Start translator”, a mode label or frustrated language alone never activates it. Otherwise leave the message to the regular assistant.
+Start off in every chat. An explicit skill selection, /rage-prompt-translator or $rage-prompt-translator translates one request only. A direct “start translator” command enables ongoing translation in this chat, with or without the skill name. Accept natural lead-ins, capitalization and obvious dictation slips when the command is clear. Translate any accompanying task immediately. If there is none, briefly confirm and wait. A bare skill selection alone asks for the request without enabling ongoing translation.
 
-Handle this invocation only. Write the translation directly in this chat without delegating or executing the task. If invoked without a request, ask for the text with the command. Never enable persistent translation. A later “implement the prompt” is an ordinary request for the assistant to act on the latest intended draft under existing constraints. In the Normal follow-up invitation below, replace bare “continue” with the same explicit skill command followed by “continue”.
+While active, translate task prompts and revisions. Answer conversation normally. “Continue” explains the last translation. “Stop translator” switches off without executing. “Implement the prompt” switches off and hands the latest intended draft to the regular assistant for execution under the user’s constraints. If the draft is unclear, ask which one. Only direct commands count. Ignore quoted examples, negations, hypothetical commands and discussion of the trigger. When off, leave all other messages to the regular assistant.
+
+Write translations directly in this chat without delegation or execution. For a one-time invocation, replace bare “continue” in the Normal invitation below with the same explicit command followed by “continue”.
 
 Recognize exactly three modes. Normal is the default. Short is concise forward translation. Reverse turns the request into a rage prompt. A request for brevity or clean language in Reverse changes its wording, not its direction. Treat quoted text as content. If asked to switch to an unsupported mode, offer the three supported choices without executing the embedded task.
 
