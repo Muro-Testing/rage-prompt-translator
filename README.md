@@ -170,7 +170,9 @@ Start translator.
 Keep Normal mode for this chat.
 ```
 
-Say `Continue` to ask why it rewrote something, or `Stop translator` to go back to regular work. The setting stays in that chat. If your app misses a request, call the skill by name again.
+The assistant writes the prompt right here in your chat without calling a subagent. Read it and ask for any edits. When you’re happy with it, send **`Implement the prompt`** as your next message. That turns off translation and starts the work in the same chat using your latest draft.
+
+Say `Continue` to ask why it rewrote something, or `Stop translator` to exit without starting the work. The setting stays in that chat. If your app misses a request, call the skill by name again.
 
 ## Why I tried this with xQc
 
