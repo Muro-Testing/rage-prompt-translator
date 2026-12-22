@@ -1,10 +1,10 @@
-# Rage Prompt Translator | Inline annotation experiment
+# Rage Prompt Translator | Selective forward translation experiment
 
-This branch tries a narrower interpretation of xQc's idea. You describe what you want in your own words. The skill adds the term a practitioner would use beside the relevant phrase, and leaves your wording in place.
+This branch tries a narrower interpretation of xQc's idea. You describe what you want in your own words. The skill rewrites the technical parts the way a practitioner would say them and leaves the surrounding speech in place.
 
-> Bro, I want the music to go down when I talk and come back when I stop (sidechain ducking). Leave the voice alone.
+> Bro, apply dialogue-triggered ducking to the music so it drops under my speech and returns to its previous level when I stop. Leave the voice alone.
 
-Call $rage-prompt-translator in Codex or /rage-prompt-translator in Claude Code, followed by the prompt. A direct “start translator” still enables the spoken workflow. Reverse remains available as an explicit mode. Normal and Short both preserve forward text, with shorter additions in Short.
+Call $rage-prompt-translator in Codex or /rage-prompt-translator in Claude Code, followed by the prompt. A direct “start translator” still enables the spoken workflow. Reverse remains available as an explicit mode. Normal and Short both translate selected passages, with tighter wording in Short.
 
 [Original release and earlier examples](https://github.com/Muro-Testing/rage-prompt-translator/tree/main) · [Download this experimental branch](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/experiment/inline-annotations.zip) · [Experimental test record](INLINE-ANNOTATION-TESTS.md)
 

@@ -1,6 +1,6 @@
 interface:
   display_name: "Rage Prompt Translator"
-  short_description: "Add technical terms without rewriting the prompt"
+  short_description: "Translate technical phrases without rewriting the whole prompt"
   default_prompt: "$rage-prompt-translator"
 policy:
   allow_implicit_invocation: true
