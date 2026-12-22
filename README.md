@@ -46,6 +46,12 @@ Try `Reverse: Build me a local website.` It pushes the agent to compare designs,
 
 [Read the exact replies and hear the clips](EXAMPLES.md)
 
+## Can I call it halfway through a chat?
+
+Yes. Say you’ve spent ten messages explaining that the camera snaps back behind your jet after a turn. Now type `$rage-prompt-translator Make it smoother without making it feel slow.` The prompt can name the chase camera and carry over your instruction to leave the aircraft physics alone.
+
+Say the same thing while working on a photo gallery and it can focus on the transition between photos instead. All three modes use relevant messages still visible in this chat, including those from before you called the translator. If two things could fit and the choice matters, it asks which one you mean.
+
 ## What if you change your mind halfway through?
 
 | What I said | What the skill gave me |
