@@ -17,6 +17,36 @@ That’s a real **Short** reply. You tell it what went wrong in your own words. 
 
 **[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
 
+## New: Selective mode and Wow mode
+
+They come in a second skill in this repo, `rage-prompt-translator-selective`. Type `$rage-prompt-translator-selective` in Codex, or `/rage-prompt-translator-selective` in Claude Code, followed by what you want.
+
+### Selective mode (the default)
+
+It keeps your own words and changes only the parts where you describe something technical in everyday language.
+
+```text
+$rage-prompt-translator-selective Bro, when the music gets loud I can't hear myself. Make it go down when I talk and come back when I stop. Leave the voice exactly where it is.
+```
+
+> Bro, when the music gets loud I can't hear myself. Apply dialogue-triggered ducking to the music bed so it drops under my speech and returns to its previous level when I stop. Leave the voice exactly where it is.
+
+### Wow mode
+
+For when something looks boring and you don't know what to ask for. Add `wow`. It searches the web and gives you a numbered list of techniques people in that field use. It doesn't build anything yet.
+
+```text
+$rage-prompt-translator-selective wow This game looks so flat and boring, the car feels like a box sliding, make it crazy.
+```
+
+Delete the numbers you don't want, or say `more` or `wilder`. Then say `implement the prompt`.
+
+`continue` explains what was changed. Say "start selective translator" to keep it on, and "stop translator" to switch it off. What comes back is different from run to run, so read it before you use it.
+
+**Install:** download the ZIP and copy the folder `rage-prompt-translator-selective` to `~/.agents/skills/` for Codex or `~/.claude/skills/` for Claude Code. Then restart the app.
+
+If it helps you, a star on this repo would mean a lot.
+
 ## Translate once or keep talking
 
 In Claude Code, type `/rage-prompt-translator` followed by your request. In Codex, select Rage Prompt Translator from the skills menu or type `$rage-prompt-translator` followed by your request. Mode names and ordinary messages alone won’t switch it on. Examples below may omit the command for readability.
