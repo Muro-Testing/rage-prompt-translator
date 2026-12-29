@@ -13,7 +13,7 @@ Normal and Short both use the selective translation procedure below. Short uses 
 
 ## Wow mode
 
-Use when an invocation or an active translator prompt says “wow”, “wow mode”, “make it crazy” as a mode request, or that the person does not know what to add and wants options. Translate the request as below, then follow [wow-menu.md](references/wow-menu.md) to research the web for that field's techniques and list the additions. Adding techniques is allowed only in this mode, and everything added stays in the numbered list, separate from the person's own words. Do not execute the request.
+Use when an invocation or an active translator prompt says “wow”, “wow mode”, “make it crazy” as a mode request, or that the person does not know what to add and wants options. Translate the request as below, then follow [wow-menu.md](references/wow-menu.md) to research the web for that field's techniques and list the additions. Follow its Improve or reimagine step first. Adding techniques is allowed only in this mode, and everything added stays in the numbered list, separate from the person's own words. Do not execute the request.
 
 ## Selective forward translation
 

@@ -39,6 +39,8 @@ For when something looks boring and you don't know what to ask for. Add `wow`. I
 $rage-prompt-translator-selective wow This game looks so flat and boring, the car feels like a box sliding, make it crazy.
 ```
 
+If something is already built, it first asks: **improve** it or **reimagine** it? Improve adds the techniques to what you have. Reimagine keeps what it is for and its real content, and is free to change the whole layout and style.
+
 Delete the numbers you don't want, or say `more` or `wilder`. Then say `implement the prompt`.
 
 `continue` explains what was changed. Say "start selective translator" to keep it on, and "stop translator" to switch it off. What comes back is different from run to run, so read it before you use it.

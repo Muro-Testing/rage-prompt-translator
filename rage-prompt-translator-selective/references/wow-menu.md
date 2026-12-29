@@ -11,6 +11,13 @@ Three reels by @ali.builds.things (game race, jet flight, ship chase; studied 20
 3. The scene, camera and subject stay the same. Only the words add quality.
 4. The last items are the showpiece moments: something breaks, grabs, explodes or rolls.
 
+## Improve or reimagine
+
+Before researching, ask one question and wait: "Do you want to improve what you have, or reimagine it from zero?" Skip the question when the request already says which (for example "keep this layout", or "you don't have to keep this style, change it however you want"). If nothing is built yet, use Improve without asking. "Make it crazy" alone does not choose.
+
+- **Improve:** follow this file as written.
+- **Reimagine:** same research and same 12 lines, with two changes. What stays is the purpose, the real content and whatever must still work; layout, style and structure are free, and line 1 is the new concept: what a person feels and does in the first moments. In the output, replace the build sentences with: "Keep a copy of what exists. Keep its purpose, real content and anything that must still work. You do not have to keep its layout, style or structure. Build a new version around the first line, then add the others in order. Compare it with the old one. If it still looks like the old one redecorated, redesign it again."
+
 ## Research first
 
 Search the web on every Wow invocation before listing anything. The person wants techniques they, and you, would not think of from memory.
