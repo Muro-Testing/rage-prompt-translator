@@ -15,7 +15,35 @@ Ever asked AI to move the subtitles and somehow the whole video moved? 😂
 
 That’s a real **Short** reply. You tell it what went wrong in your own words. It gives you a prompt you can check and paste into the AI doing the work.
 
-**[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
+**[Download ZIP](https://github.com/Muro-Testing/rage-prompt-translator/archive/refs/heads/main.zip)** · [Install](#install) · [Before and after](#before-and-after-from-my-tests) · [Test results](TESTS.md) · [See the xQc examples](EXAMPLES.md)
+
+## Before and after, from my tests
+
+Screenshots from the video where I built all of this: **[watch it on YouTube](https://youtu.be/w7cnaUG6aHc)**. These are my own runs. Yours will come out differently.
+
+### A car game, from one sentence
+
+<table>
+<tr><td align="center" valign="top"><img src="images/game-1-first.jpg" alt="First version of the car game, flat 2D hills" width="100%"><br><sub>1. First version</sub></td><td align="center" valign="top"><img src="images/game-2-after.jpg" alt="Upgraded 2D game with a sunset and more systems" width="100%"><br><sub>2. After Wow mode</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/game-3-3d.jpg" alt="3D version of the game in a desert" width="100%"><br><sub>3. Then 3D</sub></td><td align="center" valign="top"><img src="images/game-4-final.jpg" alt="Final game with a truck in a forest" width="100%"><br><sub>4. Final</sub></td></tr>
+</table>
+
+### An off-road website
+
+<table>
+<tr><td align="center" valign="top"><img src="images/site-1-first.jpg" alt="First website, Beyond the pavement" width="100%"><br><sub>1. First version</sub></td><td align="center" valign="top"><img src="images/site-2-after.jpg" alt="Second website, Get dirty" width="100%"><br><sub>2. After Wow mode</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/site-3-3d.jpg" alt="Third website, Hell's Revenge with a 3D jeep" width="100%"><br><sub>3. Reimagined</sub></td><td align="center" valign="top"><img src="images/site-4-final.jpg" alt="Final website, Into the wild" width="100%"><br><sub>4. Final</sub></td></tr>
+</table>
+
+### A video edit, by complaining
+
+<table>
+<tr><td align="center" valign="top"><img src="images/edit-1-raw.jpg" alt="Raw footage of me sitting in the garden" width="100%"><br><sub>1. Raw footage</sub></td><td align="center" valign="top"><img src="images/edit-2-after.jpg" alt="First edit, a vertical ad with captions" width="220"><br><sub>2. First edit</sub></td><td align="center" valign="top"><img src="images/edit-3-final.jpg" alt="Edit with holographic dashboards around me" width="100%"><br><sub>3. After more complaining</sub></td></tr>
+</table>
+
+### A landing page for this translator
+
+<img src="images/landing-page.jpg" alt="Landing page that says Type angry, prompt smart" width="100%">
 
 ## New: Selective mode and Wow mode
 
