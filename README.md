@@ -24,7 +24,7 @@ Screenshots from the video where I built all of this: **[watch it on YouTube](ht
 ### A car game, from one sentence
 
 <table>
-<tr><td align="center" valign="top"><img src="images/game-1-first.jpg" alt="First version of the car game, flat 2D hills" width="100%"><br><sub>1. First version</sub></td><td align="center" valign="top"><img src="images/game-2-after.jpg" alt="Upgraded 2D game with a sunset and more systems" width="100%"><br><sub>2. After Wow mode</sub></td></tr>
+<tr><td align="center" valign="top"><img src="images/game-1-first.jpg" alt="First version of the car game, flat 2D hills" width="100%"><br><sub>1. First version</sub></td><td align="center" valign="top"><img src="images/game-2-after.jpg" alt="Upgraded 2D game with a sunset and more systems" width="340"><br><sub>2. After Wow mode</sub></td></tr>
 <tr><td align="center" valign="top"><img src="images/game-3-3d.jpg" alt="3D version of the game in a desert" width="100%"><br><sub>3. Then 3D</sub></td><td align="center" valign="top"><img src="images/game-4-final.jpg" alt="Final game with a truck in a forest" width="100%"><br><sub>4. Final</sub></td></tr>
 </table>
 
