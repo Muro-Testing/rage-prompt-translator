@@ -49,6 +49,22 @@ Delete the numbers you don't want, or say `more` or `wilder`. Then say `implemen
 
 If it helps you, a star on this repo would mean a lot.
 
+## All the commands
+
+Each mode has its own command. Type `/name` in Claude Code or `$name` in Codex, then your request.
+
+| Command | What you get |
+| --- | --- |
+| `rage-prompt-translator` | Normal: the full expert prompt |
+| `rage-prompt-translator-reverse` | Your calm request as a rant |
+| `rage-prompt-translator-wow` | The full expert prompt plus a researched list of techniques to add |
+| `rage-prompt-translator-selective` | Your own words, with only the technical parts rewritten |
+| `rage-prompt-translator-selective-reverse` | A rant, through the selective translator |
+| `rage-prompt-translator-selective-wow` | Your words plus the researched list |
+| `rage-prompt-translator-selective-wow-reverse` | A rant that demands every technique on the list |
+
+**Install all of them:** download the ZIP and copy every `rage-prompt-translator*` folder to `~/.agents/skills/` for Codex or `~/.claude/skills/` for Claude Code, then restart the app. The five extra commands read the two main folders, so keep them side by side.
+
 ## Translate once or keep talking
 
 In Claude Code, type `/rage-prompt-translator` followed by your request. In Codex, select Rage Prompt Translator from the skills menu or type `$rage-prompt-translator` followed by your request. Mode names and ordinary messages alone won’t switch it on. Examples below may omit the command for readability.

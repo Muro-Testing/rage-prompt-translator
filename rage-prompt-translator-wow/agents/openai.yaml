@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rage Prompt Wow"
+  short_description: "Full expert prompt plus a researched numbered list of techniques that would make the result far better."
+  default_prompt: "$rage-prompt-translator-wow"
+policy:
+  allow_implicit_invocation: false

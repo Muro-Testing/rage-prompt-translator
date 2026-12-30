@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rage Prompt Reverse"
+  short_description: "Turn a calm request into a rage prompt (normal translator)."
+  default_prompt: "$rage-prompt-translator-reverse"
+policy:
+  allow_implicit_invocation: false

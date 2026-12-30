@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rage Prompt Selective Wow"
+  short_description: "Keep your words, fix only the technical parts, and list researched techniques to add."
+  default_prompt: "$rage-prompt-translator-selective-wow"
+policy:
+  allow_implicit_invocation: false
